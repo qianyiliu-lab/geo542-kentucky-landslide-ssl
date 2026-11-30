@@ -2,14 +2,14 @@
 
 Portable code and a versioned data restoration workflow for Qianyi Liu's GEO542 Final Project (final submission: November 30, 2026). The study compares single-view ResNet18 initialization strategies with logistic regression for 10 m landslide susceptibility mapping in six eastern Kentucky counties.
 
-The backup includes the code and inputs needed to **retrain the course models and generate complete regional maps**. Git contains code, configurations and documentation. Private Google Drive files contain the training data and 12 upstream SSL encoders used to initialize the course experiment. The 35 final selected map models are intentionally not uploaded, following the owner's November 30, 2026 decision.
+The backup includes the code and inputs needed to **retrain the course models and generate complete regional maps**. This public GitHub repository contains code, configurations and documentation. Google Drive files, available to anyone with the links, contain the training data and 12 upstream SSL encoders used to initialize the course experiment. The 35 final selected map models are intentionally not uploaded, following the owner's November 30, 2026 decision.
 
 ## Get the data
 
 - [GEO542 data folder: training inputs and checksums](https://drive.google.com/drive/folders/1-UAPaRbbj0VFvi-y4f9f-Kjx3baVPWRj)
 - [Shared Kentucky conditioning-factor and inventory archive](https://drive.google.com/file/d/11nMkJZ78IZCsRtPareXZNmsxDT3Ikxi0/view?usp=drivesdk)
 
-Both locations require access through the owner's Google account. The Kentucky archive is reused from the SSL project without duplicating or moving it. Its 20 required files were matched against the actual GEO542 inputs using SHA-256.
+The code repository is public, and both Drive locations allow anyone with the links to view and download the files without requesting access. Viewers cannot edit the Drive files. The Kentucky archive is reused from the SSL project without duplicating or moving it. Its 20 required files were matched against the actual GEO542 inputs using SHA-256.
 
 | Download | Purpose | Compressed bytes |
 |---|---|---:|

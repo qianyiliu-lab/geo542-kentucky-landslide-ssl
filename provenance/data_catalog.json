@@ -129,7 +129,15 @@
           "bytes": 1578,
           "sha256": "53b5e22358887538b9e78874a6bcfbdf24c3395a55dba69b78f9078b22a451de"
         }
-      ]
+      ],
+      "public_access": {
+        "status": "anyone_with_link",
+        "role": "reader",
+        "allow_file_discovery": false,
+        "verified_at_utc": "2026-11-30T21:45:34.084Z",
+        "verification": "Google Drive permission metadata readback",
+        "file_id": "11nMkJZ78IZCsRtPareXZNmsxDT3Ikxi0"
+      }
     },
     {
       "key": "training",
@@ -511,7 +519,16 @@
           "sha256": "fe1f6348ee92c52bbf82743989d172e2da9ad415179df0c3bbdae38ca1071e04"
         }
       ],
-      "delivery_status": "complete_verified"
+      "delivery_status": "complete_verified",
+      "public_access": {
+        "status": "anyone_with_link",
+        "role": "reader",
+        "allow_file_discovery": false,
+        "verified_at_utc": "2026-11-30T21:45:34.084Z",
+        "verification": "Google Drive permission metadata readback",
+        "verified_part_count": 22,
+        "folder_id": "1-UAPaRbbj0VFvi-y4f9f-Kjx3baVPWRj"
+      }
     },
     {
       "key": "reference",
