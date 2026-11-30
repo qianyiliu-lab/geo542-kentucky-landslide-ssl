@@ -585,7 +585,6 @@
           "sha256": "a3e5888a9949b758649f891d0be56acb40bf36c5ad0a8f5a8b46cec19f0006bd"
         }
       ],
-      "folder_url": "https://drive.google.com/drive/folders/1-UAPaRbbj0VFvi-y4f9f-Kjx3baVPWRj",
       "files": [
         {
           "archive_path": "data/reference_run/cnn/jobs/scratch__enc_3e-05__head_0.0001__seed_42__fold_0/best.pt",
@@ -876,7 +875,10 @@
           "sha256": "8d5a5fe9eb5233ec4fd967aa2c0890ca6b34d962c0e7b9fa137d0a6ad6b0bb65"
         }
       ],
-      "delivery_status": "awaiting_explicit_upload_approval"
+      "delivery_status": "excluded_by_user_decision",
+      "availability": "local_only",
+      "decision_date": "2026-11-30",
+      "decision_note": "The owner declined uploading the 35 optional trained reference map models on 2026-11-30. Retraining and new full-map generation remain supported by the uploaded training inputs and code. The 12 original SSL initialization encoders in the training archive are unchanged."
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 Portable code and a versioned data restoration workflow for Qianyi Liu's GEO542 Final Project (final submission: November 30, 2026). The study compares single-view ResNet18 initialization strategies with logistic regression for 10 m landslide susceptibility mapping in six eastern Kentucky counties.
 
-The backup includes the code and inputs needed to **retrain the course models and generate complete regional maps**, as well as an alternative that regenerates maps directly from the original selected models. Git contains code, configurations and documentation. Large data and model weights are stored separately in private Google Drive files.
+The backup includes the code and inputs needed to **retrain the course models and generate complete regional maps**. Git contains code, configurations and documentation. Private Google Drive files contain the training data and 12 upstream SSL encoders used to initialize the course experiment. The 35 final selected map models are intentionally not uploaded, following the owner's November 30, 2026 decision.
 
 ## Get the data
 
@@ -15,9 +15,8 @@ Both locations require access through the owner's Google account. The Kentucky a
 |---|---|---:|
 | `Kentucky-SSL-Six-County-10m-Conditioning-Factors-and-Landslide-Inventory_2026-11-12.zip` | Original aligned rasters, masks, boundary and spatial protocol inputs | 2,562,324,392 |
 | `GEO542-Kentucky-SSL-Training-Inputs_2026-11-30.zip.part*` | Frozen samples/splits, normalization, patch caches, 12 original SSL encoders, six evaluation CSVs | 2,121,979,945 combined |
-| `GEO542-Kentucky-SSL-Reference-Map-Models_2026-11-30.zip.part*` | Optional 35 original map models; prepared locally, cloud upload awaiting owner approval | 1,250,024,092 combined |
 
-The **22 training parts are uploaded**. The optional 13 reference-model parts are **not yet uploaded**; their catalog status is `awaiting_explicit_upload_approval`. They are unnecessary for retraining and generating complete maps from the newly trained models. The archived-original-model route becomes downloadable only after that optional upload is approved and completed.
+The **22 training parts are uploaded**. The optional final-model archive is excluded from the cloud backup by owner decision; its catalog status is `excluded_by_user_decision`. Retraining creates new fitted models and complete maps without that archive. The 12 initialization encoders already included in the training inputs are retained; they are distinct from the 35 final map models.
 
 Download every numbered part of an archive, retaining its exact filename. These are byte segments of a ZIP, not independently extractable ZIPs. If Drive wraps a multi-file download in another ZIP, extract that wrapper first. Put the original Kentucky ZIP and the downloaded parts in one folder, then run from this repository:
 
@@ -39,7 +38,7 @@ Choose the route needed; do not launch the full grid merely to check that data r
 
 1. **Recompute the reported numerical results.** In a separate Python 3.12.14 environment, install `evaluation/requirements.txt` and run `python evaluation/reproduce.py`. This reproduces 42 metrics, paired block intervals, class-specific errors and regional summaries from saved predictions/totals. See [evaluation instructions](evaluation/README.md).
 2. **Retrain and map.** Create the documented training environment, run course preflight, then smoke and execute; run analysis and regional mapping afterward. The grid contains 2,025 CNN jobs plus logistic selection. See the exact commands in [training and full mapping](docs/TRAINING.md).
-3. **Optionally map the original selected models directly.** Once the optional reference archive is available, restore it and use `--reference-run data/reference_run`. This avoids rerunning model selection and preserves original checkpoint identities. The same [mapping guide](docs/TRAINING.md#full-maps-from-the-original-selected-weights) provides commands.
+3. **Local-only original-model mapping.** The preserved reference route works only when the original selected models are available locally; these final weights are not part of the cloud backup. See the [local reference guide](docs/TRAINING.md#full-maps-from-the-original-selected-weights). Use the retraining route for a new computer restored from GitHub and Drive.
 4. **Optionally regenerate upstream SSL encoders.** The original course experiment starts from the supplied 12 encoders. The preserved upstream runner can retrain those encoders from the raw rasters and fixed centers, with outputs isolated from the archived encoder bank. See [upstream SSL instructions](docs/TRAINING.md#optional-upstream-ssl-regeneration).
 
 Training setup:
@@ -74,7 +73,7 @@ These are research components coupled to the archived protocol, configurations a
 
 ## Reproducibility boundaries
 
-Frozen inputs, seeds, selection logic, source hashes and original selected weights are preserved. Different GPU/software stacks can change fitted weights and selected settings; fresh training is not guaranteed to reproduce historical results bit for bit. The original selected model archive provides a separate route for map reconstruction without retraining.
+Frozen inputs, initialization encoders, seeds, selection logic and source hashes are backed up. Different GPU/software stacks can change fitted weights and selected settings; fresh training is not guaranteed to reproduce historical results bit for bit. Original selected model weights remain local and are intentionally excluded from this cloud backup.
 
 The target region was available during pretraining (transductive learning). Background samples are not independently verified landslide absences, and the spatial holdout had been used in prior experiments. Retain these limitations when reusing or reporting the experiment.
 

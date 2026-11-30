@@ -2,6 +2,8 @@
 
 The checks below were executed on **2026-11-30** using the portable repository and data restored from the three archive sets. The original project, original experiment outputs and archived reference selection locks were not modified. No new training or full regional map run was performed during this backup.
 
+These checks included locally retained reference models. After validation, the owner chose not to upload the 35 final map models. The cloud backup retains training inputs and 12 upstream initialization encoders; the reference-model checks below remain evidence of the local validation and do not imply that final models are downloadable.
+
 ## Checks completed
 
 | Check | Result |

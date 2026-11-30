@@ -1,6 +1,6 @@
 # Training and full regional mapping
 
-Run commands from the repository root after restoring the Drive archives as described in the root README. The course input archive supplies `data/source_outputs/` (fixed samples, splits, normalization and three local patch caches) and `data/source_encoders/` (12 original upstream SSL encoders). The Kentucky archive supplies the original 13 rasters, validity/exclusion masks, positive-center index and boundary under `Conditioning factor preparation/data/processed/`. The optional reference archive supplies `data/reference_run/`.
+Run commands from the repository root after restoring the Drive archives as described in the root README. The course input archive supplies `data/source_outputs/` (fixed samples, splits, normalization and three local patch caches) and `data/source_encoders/` (12 original upstream SSL encoders). The Kentucky archive supplies the original 13 rasters, validity/exclusion masks, positive-center index and boundary under `Conditioning factor preparation/data/processed/`. The optional reference archive supplies `data/reference_run/` only when available locally; the owner chose not to upload the 35 final map models.
 
 Use the documented training environment. The current code was preserved from the original project, with the path adapters listed in `provenance/portability.patch`. `provenance/source-copy-manifest.json` records original and copied SHA-256 digests. These checks establish source and input identity; a full fresh training run was not executed as part of this backup.
 
@@ -9,7 +9,7 @@ Use the documented training environment. The current code was preserved from the
 | Route | Inputs and output | What it establishes |
 |---|---|---|
 | Archived evaluation | `evaluation/` code and its archived CSV inputs | Recomputes report metrics, paired intervals and regional summaries from captured predictions/statistics. |
-| Reference model mapping | Original 35 map models plus raw rasters and frozen normalization | Regenerates full regional rasters from the original selected model weights. No training. |
+| Local-only reference model mapping | Original 35 map models plus raw rasters and frozen normalization; final models excluded from cloud backup | Regenerates full regional rasters from locally retained original weights. No training. |
 | Course retraining | Original 12 SSL initial encoders plus fixed local caches/splits | Repeats all 2,025 CNN jobs, logistic selection, final evaluation and full maps using newly trained course models. |
 | Optional upstream SSL | Raw rasters, fixed 50,000 training and 50,000 monitor centers | Regenerates the 12 upstream initial encoders, then permits another course run with those new encoders. This is a new run, not the historical encoder bank. |
 
@@ -49,7 +49,7 @@ The original course mapped three comparison groups: **Scratch, VICReg and logist
 
 ## Full maps from the original selected weights
 
-Restore the optional reference archive, then use a separate output folder:
+This route requires locally retained original models. They are intentionally excluded from the cloud backup by the owner's November 30, 2026 decision. For a new computer with only the GitHub/Drive backup, use course retraining and mapping from newly trained models above. If the optional reference archive is already available locally, restore it and use a separate output folder:
 
 ```console
 python scripts/run_geo542_regional_mapping.py --reference-run data/reference_run --output outputs/geo542_reference_maps --mode preflight
