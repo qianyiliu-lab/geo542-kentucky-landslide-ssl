@@ -1,0 +1,369 @@
+{
+  "source_project": "LSM_SSL_ResNet18_Project",
+  "source_files": [
+    {
+      "path": "scripts/15_run_kentucky_spatial_v2_ssl.py",
+      "original_sha256": "49bdb50283db38ed8088c7e82b89d6028f90ebb17d166e7161872b6cec0d8060",
+      "portable_sha256": "50246f0ffcecc736e8ab0d73361c858b50b1c7ab88981a64f48caa40c3bc70cb",
+      "modified": true
+    },
+    {
+      "path": "scripts/analyze_geo542_single_view_results.py",
+      "original_sha256": "387d89df2d120ba8528608e45ac9782c4432d13888e1a022a3adceb4769c5dc8",
+      "portable_sha256": "caac33127ad65a9b24f403a28fbcb51d3d2f3438aacf17112aaa038a4b353351",
+      "modified": true
+    },
+    {
+      "path": "scripts/evaluate_geo542_scratch_lr_diagnostic.py",
+      "original_sha256": "de781024fc1ef15693727f6d927b9abbdb692f0c03a8d83d0b7d3e08d235f91a",
+      "portable_sha256": "6c09039cca75aab37607b5515af00178ce1c726dc51bfe7012fe20b8a5e68ac4",
+      "modified": true
+    },
+    {
+      "path": "scripts/qa_geo542_regional_mapping.py",
+      "original_sha256": "8b53e3d6495b906a83e2b0b9d1b5a84509708b368d8daf8ad969516a5683eb58",
+      "portable_sha256": "33ad6e7b0cf98e0d21e5d9f489d11bea1268f1ba3817c74910328ad65181dc21",
+      "modified": true
+    },
+    {
+      "path": "scripts/run_geo542_regional_mapping.py",
+      "original_sha256": "50fdf075463c2c94a12798a1c7929d63c65065b8780229d01496deed166aca0c",
+      "portable_sha256": "91f9caff851f984ac971abe69682f0aaa7e697bf07a513c36f84a6b47f52e321",
+      "modified": true
+    },
+    {
+      "path": "scripts/run_geo542_single_view.py",
+      "original_sha256": "6848c0573d7e7ac2de62215cf27486348d524f1575409bb583ae94b7af68ffd5",
+      "portable_sha256": "6848c0573d7e7ac2de62215cf27486348d524f1575409bb583ae94b7af68ffd5",
+      "modified": false
+    },
+    {
+      "path": "src/__init__.py",
+      "original_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "portable_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "modified": false
+    },
+    {
+      "path": "src/geo542_single_view.py",
+      "original_sha256": "46f40607f8a5f4c21d825ad993c78060ebc233db4f6bf9e420d9165df8813d80",
+      "portable_sha256": "2db5d7fc7bf5515ffc1cfecbae6126ee343676a94a9ce5eac8fa2b85ce93eb81",
+      "modified": true
+    },
+    {
+      "path": "src/kentucky_manuscript_numbering.py",
+      "original_sha256": "8ca07b18265f040c327941f544cdf47dbb58ad3de2686264a104d8213df0f68e",
+      "portable_sha256": "8ca07b18265f040c327941f544cdf47dbb58ad3de2686264a104d8213df0f68e",
+      "modified": false
+    },
+    {
+      "path": "src/kentucky_mtpi.py",
+      "original_sha256": "7817ca8fb4156bfb3ac8986112b8bc090804798ac0e1ecf2e28cb8c2e26a4c32",
+      "portable_sha256": "7817ca8fb4156bfb3ac8986112b8bc090804798ac0e1ecf2e28cb8c2e26a4c32",
+      "modified": false
+    },
+    {
+      "path": "src/kentucky_mtpi_figures.py",
+      "original_sha256": "d1a699d1e223dabfde06a28c810f5d5f89035530dbd2b90de52bf177fbc61b10",
+      "portable_sha256": "d1a699d1e223dabfde06a28c810f5d5f89035530dbd2b90de52bf177fbc61b10",
+      "modified": false
+    },
+    {
+      "path": "src/kentucky_spatial_v2_cache.py",
+      "original_sha256": "930914164a56c495d7ed6d1843786d01d9cdba691c5845b95f711ee4ac4e831c",
+      "portable_sha256": "930914164a56c495d7ed6d1843786d01d9cdba691c5845b95f711ee4ac4e831c",
+      "modified": false
+    },
+    {
+      "path": "src/kentucky_spatial_v2_data.py",
+      "original_sha256": "b6268f14e87c0774843d631d5b16e237f080693b5cebc2d91a4ea91e0b310e3f",
+      "portable_sha256": "b6268f14e87c0774843d631d5b16e237f080693b5cebc2d91a4ea91e0b310e3f",
+      "modified": false
+    },
+    {
+      "path": "src/kentucky_spatial_v2_downstream.py",
+      "original_sha256": "9555cdf8e3e230e182d99a09d7d9aaced949f1e9f91df86e84421009bd609793",
+      "portable_sha256": "9555cdf8e3e230e182d99a09d7d9aaced949f1e9f91df86e84421009bd609793",
+      "modified": false
+    },
+    {
+      "path": "src/kentucky_spatial_v2_epoch_selection.py",
+      "original_sha256": "0a00a7b720df6c3326e32cdaa2b79d02345d30679e65b4ab545ec8e9cd6f3609",
+      "portable_sha256": "0a00a7b720df6c3326e32cdaa2b79d02345d30679e65b4ab545ec8e9cd6f3609",
+      "modified": false
+    },
+    {
+      "path": "src/kentucky_spatial_v2_figure4.py",
+      "original_sha256": "f87bf91b4e1c3bf20db7ba51a20595bf41887ec2cf61fc5c076b86101a2de6a7",
+      "portable_sha256": "f87bf91b4e1c3bf20db7ba51a20595bf41887ec2cf61fc5c076b86101a2de6a7",
+      "modified": false
+    },
+    {
+      "path": "src/kentucky_spatial_v2_figure6.py",
+      "original_sha256": "e7238181d1a0dc919b64e14d003e92d8776856fa7443e31a1656dc660f9bced4",
+      "portable_sha256": "e7238181d1a0dc919b64e14d003e92d8776856fa7443e31a1656dc660f9bced4",
+      "modified": false
+    },
+    {
+      "path": "src/kentucky_spatial_v2_figure7.py",
+      "original_sha256": "425179df66b3671dd97f94724f65fdad327ccd767fd5925c53f582e7a375db5a",
+      "portable_sha256": "425179df66b3671dd97f94724f65fdad327ccd767fd5925c53f582e7a375db5a",
+      "modified": false
+    },
+    {
+      "path": "src/kentucky_spatial_v2_manuscript.py",
+      "original_sha256": "327d6f9f4a7d3c3d6cbaf74d85bb9610774518387713b706f5ebd6ad5bebb984",
+      "portable_sha256": "327d6f9f4a7d3c3d6cbaf74d85bb9610774518387713b706f5ebd6ad5bebb984",
+      "modified": false
+    },
+    {
+      "path": "src/kentucky_spatial_v2_map_sync.py",
+      "original_sha256": "328a64d0faf9de8cf2e976a8a755a9add3595006371646b0d6824a10f47ceef7",
+      "portable_sha256": "328a64d0faf9de8cf2e976a8a755a9add3595006371646b0d6824a10f47ceef7",
+      "modified": false
+    },
+    {
+      "path": "src/kentucky_spatial_v2_pretext_examples.py",
+      "original_sha256": "0f0eda9f77e0eb202882cba02de30d5d6807e3ed676cb9774ed343ce18e61a9e",
+      "portable_sha256": "0f0eda9f77e0eb202882cba02de30d5d6807e3ed676cb9774ed343ce18e61a9e",
+      "modified": false
+    },
+    {
+      "path": "src/kentucky_spatial_v2_ssl.py",
+      "original_sha256": "31dc16d99f0e7c05708b98ad16b6eaeb70b7c1fac3500f83ebf1351f6e3ca171",
+      "portable_sha256": "31dc16d99f0e7c05708b98ad16b6eaeb70b7c1fac3500f83ebf1351f6e3ca171",
+      "modified": false
+    },
+    {
+      "path": "src/kentucky_spatial_v2_stage3_figures.py",
+      "original_sha256": "681cd0d0dd448de1c25385466bc2632208ffd42e0fc51a67ce0cc347e1a71532",
+      "portable_sha256": "681cd0d0dd448de1c25385466bc2632208ffd42e0fc51a67ce0cc347e1a71532",
+      "modified": false
+    },
+    {
+      "path": "src/kentucky_spatial_v2_stage4.py",
+      "original_sha256": "98d6008bfb7dc3ea3c251c4671c465c682ddb8d74a0a1d9efa7d2e105fcf71ae",
+      "portable_sha256": "98d6008bfb7dc3ea3c251c4671c465c682ddb8d74a0a1d9efa7d2e105fcf71ae",
+      "modified": false
+    },
+    {
+      "path": "src/kentucky_whole_region_inference.py",
+      "original_sha256": "1bcb39aabf0d0668fc37096cd6f25539f9195a757c5bebe0b80658e91360a4d4",
+      "portable_sha256": "1bcb39aabf0d0668fc37096cd6f25539f9195a757c5bebe0b80658e91360a4d4",
+      "modified": false
+    },
+    {
+      "path": "src/models_resnet18.py",
+      "original_sha256": "3969590673ee1cade097b125c6976e75d53d1e8ab201c5c1f31147d375dad9ab",
+      "portable_sha256": "3969590673ee1cade097b125c6976e75d53d1e8ab201c5c1f31147d375dad9ab",
+      "modified": false
+    },
+    {
+      "path": "src/patch_dataset.py",
+      "original_sha256": "50a3f7813ea718717bbaea1fa2e20230c6ecfc5831b3f25f49d96328a9d2a616",
+      "portable_sha256": "50a3f7813ea718717bbaea1fa2e20230c6ecfc5831b3f25f49d96328a9d2a616",
+      "modified": false
+    },
+    {
+      "path": "src/ssl_contrastive.py",
+      "original_sha256": "ba07c3e8ac76c4ddf4fa401b77eda4387dd697d1d8eafc347b00fe241c9b0294",
+      "portable_sha256": "ba07c3e8ac76c4ddf4fa401b77eda4387dd697d1d8eafc347b00fe241c9b0294",
+      "modified": false
+    },
+    {
+      "path": "src/ssl_jigsaw.py",
+      "original_sha256": "d18902f220460cbed1e24b363cdb8d7ec952fde4da4afd634ceb8ba9984d8e5b",
+      "portable_sha256": "d18902f220460cbed1e24b363cdb8d7ec952fde4da4afd634ceb8ba9984d8e5b",
+      "modified": false
+    },
+    {
+      "path": "src/ssl_masked_recon.py",
+      "original_sha256": "ee6638250661e0446aee239de2f9a7510ef99e93b164a5c9e569e8f97259fd75",
+      "portable_sha256": "ee6638250661e0446aee239de2f9a7510ef99e93b164a5c9e569e8f97259fd75",
+      "modified": false
+    },
+    {
+      "path": "src/ssl_rotation.py",
+      "original_sha256": "68aa084ffee11884332bb79725d10efd1f19f30742b1fd15de018ba301c3a0bd",
+      "portable_sha256": "68aa084ffee11884332bb79725d10efd1f19f30742b1fd15de018ba301c3a0bd",
+      "modified": false
+    },
+    {
+      "path": "src/ssl_spatial_v2.py",
+      "original_sha256": "74fcd270b848ee06daf08de4e69d0b659471f3b883cd7ca8de1cb03e6e057ea0",
+      "portable_sha256": "74fcd270b848ee06daf08de4e69d0b659471f3b883cd7ca8de1cb03e6e057ea0",
+      "modified": false
+    },
+    {
+      "path": "src/train_ssl.py",
+      "original_sha256": "cfc42440bfac18aa1e8a584b8a305caee10224fb5c401ce4ddbae4931c550a91",
+      "portable_sha256": "cfc42440bfac18aa1e8a584b8a305caee10224fb5c401ce4ddbae4931c550a91",
+      "modified": false
+    }
+  ],
+  "config_files": [
+    {
+      "path": "configs/geo542_single_view_random_20261025.json",
+      "original_path": "configs/geo542_single_view_random_20261025.json",
+      "original_sha256": "5e5d4c0f560cd670e3a76a524fbc9699d23c08f0d345b053bd9bfe41307826b7",
+      "portable_sha256": "ede3e0b5e4df0aa9f0efd1257cff7446752aa92cbbe2a346b557477291095512",
+      "modified": true
+    },
+    {
+      "path": "Conditioning factor preparation/config/geo542_spatial_v2.yaml",
+      "original_path": "Conditioning factor preparation/config/kentucky_spatial_v2_random_main_20260929.yaml",
+      "original_sha256": "5c0a18526fad77952f02c0dd7e1cfc227c9a2385ebdfe2252bfa1e7cf1f7706c",
+      "portable_sha256": "5b7d27f17f9a6d1dfc70bfb6dde3e3689609e8cb284afb223107ab1f9ab5be62",
+      "modified": true
+    }
+  ],
+  "entry_points": [
+    "scripts/run_geo542_single_view.py",
+    "scripts/run_geo542_regional_mapping.py",
+    "scripts/qa_geo542_regional_mapping.py",
+    "scripts/analyze_geo542_single_view_results.py",
+    "scripts/evaluate_geo542_scratch_lr_diagnostic.py",
+    "scripts/15_run_kentucky_spatial_v2_ssl.py"
+  ],
+  "dependency_graph": {
+    "scripts/15_run_kentucky_spatial_v2_ssl.py": [
+      "src/kentucky_spatial_v2_cache.py",
+      "src/kentucky_spatial_v2_data.py",
+      "src/kentucky_spatial_v2_ssl.py"
+    ],
+    "src/kentucky_spatial_v2_ssl.py": [
+      "src/kentucky_spatial_v2_cache.py",
+      "src/kentucky_spatial_v2_data.py",
+      "src/patch_dataset.py",
+      "src/ssl_contrastive.py",
+      "src/ssl_masked_recon.py",
+      "src/ssl_spatial_v2.py",
+      "src/train_ssl.py"
+    ],
+    "src/train_ssl.py": [
+      "src/ssl_contrastive.py",
+      "src/ssl_jigsaw.py",
+      "src/ssl_masked_recon.py",
+      "src/ssl_rotation.py"
+    ],
+    "src/ssl_rotation.py": [
+      "src/models_resnet18.py",
+      "src/patch_dataset.py",
+      "src/ssl_masked_recon.py"
+    ],
+    "src/ssl_masked_recon.py": [
+      "src/models_resnet18.py",
+      "src/patch_dataset.py"
+    ],
+    "src/patch_dataset.py": [],
+    "src/models_resnet18.py": [],
+    "src/ssl_jigsaw.py": [
+      "src/models_resnet18.py",
+      "src/patch_dataset.py",
+      "src/ssl_masked_recon.py"
+    ],
+    "src/ssl_contrastive.py": [
+      "src/models_resnet18.py",
+      "src/patch_dataset.py",
+      "src/ssl_masked_recon.py"
+    ],
+    "src/ssl_spatial_v2.py": [
+      "src/models_resnet18.py"
+    ],
+    "src/kentucky_spatial_v2_cache.py": [
+      "src/kentucky_spatial_v2_data.py",
+      "src/patch_dataset.py"
+    ],
+    "src/kentucky_spatial_v2_data.py": [
+      "src/patch_dataset.py"
+    ],
+    "scripts/evaluate_geo542_scratch_lr_diagnostic.py": [
+      "src/geo542_single_view.py"
+    ],
+    "src/geo542_single_view.py": [
+      "src/kentucky_spatial_v2_downstream.py",
+      "src/kentucky_spatial_v2_epoch_selection.py",
+      "src/models_resnet18.py"
+    ],
+    "src/kentucky_spatial_v2_epoch_selection.py": [],
+    "src/kentucky_spatial_v2_downstream.py": [
+      "src/kentucky_spatial_v2_cache.py",
+      "src/kentucky_spatial_v2_data.py",
+      "src/kentucky_spatial_v2_epoch_selection.py",
+      "src/models_resnet18.py"
+    ],
+    "scripts/analyze_geo542_single_view_results.py": [
+      "src/geo542_single_view.py"
+    ],
+    "scripts/qa_geo542_regional_mapping.py": [
+      "src/geo542_single_view.py",
+      "src/kentucky_spatial_v2_data.py",
+      "src/kentucky_spatial_v2_stage4.py"
+    ],
+    "src/kentucky_spatial_v2_stage4.py": [
+      "src/kentucky_spatial_v2_data.py",
+      "src/kentucky_spatial_v2_manuscript.py",
+      "src/kentucky_spatial_v2_map_sync.py",
+      "src/kentucky_whole_region_inference.py",
+      "src/models_resnet18.py"
+    ],
+    "src/kentucky_spatial_v2_map_sync.py": [
+      "src/kentucky_mtpi.py"
+    ],
+    "src/kentucky_mtpi.py": [
+      "src/kentucky_spatial_v2_data.py",
+      "src/kentucky_spatial_v2_stage4.py"
+    ],
+    "src/kentucky_spatial_v2_manuscript.py": [
+      "src/kentucky_manuscript_numbering.py",
+      "src/kentucky_mtpi_figures.py",
+      "src/kentucky_spatial_v2_data.py",
+      "src/kentucky_spatial_v2_figure4.py",
+      "src/kentucky_spatial_v2_figure6.py",
+      "src/kentucky_spatial_v2_figure7.py",
+      "src/kentucky_spatial_v2_pretext_examples.py",
+      "src/kentucky_spatial_v2_stage3_figures.py"
+    ],
+    "src/kentucky_spatial_v2_figure4.py": [
+      "src/kentucky_spatial_v2_data.py",
+      "src/kentucky_spatial_v2_manuscript.py"
+    ],
+    "src/kentucky_mtpi_figures.py": [
+      "src/kentucky_manuscript_numbering.py",
+      "src/kentucky_mtpi.py"
+    ],
+    "src/kentucky_manuscript_numbering.py": [],
+    "src/kentucky_spatial_v2_stage3_figures.py": [
+      "src/kentucky_spatial_v2_cache.py",
+      "src/kentucky_spatial_v2_data.py",
+      "src/kentucky_spatial_v2_manuscript.py"
+    ],
+    "src/kentucky_spatial_v2_figure7.py": [
+      "src/kentucky_spatial_v2_data.py",
+      "src/kentucky_spatial_v2_manuscript.py",
+      "src/kentucky_spatial_v2_pretext_examples.py"
+    ],
+    "src/kentucky_spatial_v2_pretext_examples.py": [
+      "src/kentucky_spatial_v2_cache.py",
+      "src/kentucky_spatial_v2_data.py",
+      "src/kentucky_spatial_v2_ssl.py",
+      "src/ssl_contrastive.py",
+      "src/ssl_masked_recon.py"
+    ],
+    "src/kentucky_spatial_v2_figure6.py": [
+      "src/kentucky_spatial_v2_manuscript.py"
+    ],
+    "src/kentucky_whole_region_inference.py": [
+      "src/models_resnet18.py",
+      "src/patch_dataset.py"
+    ],
+    "scripts/run_geo542_regional_mapping.py": [
+      "src/geo542_single_view.py",
+      "src/kentucky_spatial_v2_data.py",
+      "src/kentucky_spatial_v2_stage4.py",
+      "src/kentucky_whole_region_inference.py"
+    ],
+    "scripts/run_geo542_single_view.py": [
+      "src/geo542_single_view.py"
+    ]
+  }
+}

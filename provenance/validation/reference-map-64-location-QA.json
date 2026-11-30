@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "patch_max_absolute_error": 0.0,
+  "test_prediction_max_absolute_errors": {
+    "scratch_mean": 0.00017905995407108133,
+    "scratch_sd": 0.00016950778583908754,
+    "vicreg_mean": 6.514845581051532e-05,
+    "vicreg_sd": 9.531488132476229e-05,
+    "logistic_mean": 2.6688067755742395e-08,
+    "logistic_sd": 9.1088057929678e-10
+  },
+  "test_locations": 64,
+  "amp_tolerance": 0.001,
+  "expected_valid_pixels": 62292870
+}

@@ -1,0 +1,32 @@
+{
+  "captured_date": "2026-11-30",
+  "classification": "current observed validation environment; not a historical lock or a clean-install test",
+  "python": "3.9.24 (main, Oct 21 2025, 20:14:38) [MSC v.1929 64 bit (AMD64)]",
+  "python_version": "3.9.24",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "packages": {
+    "numpy": "1.24.3",
+    "pandas": "2.3.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.5.1",
+    "torch": "2.3.1",
+    "joblib": "1.5.2",
+    "psutil": "7.0.0",
+    "rasterio": "1.4.3",
+    "PyYAML": "6.0.2",
+    "geopandas": null,
+    "pyproj": "3.6.1",
+    "matplotlib": "3.9.2",
+    "Pillow": "11.1.0",
+    "affine": "2.4.0",
+    "shapely": null,
+    "fiona": null,
+    "pyogrio": null,
+    "packaging": "25.0",
+    "pip": "25.2"
+  },
+  "torch_cuda_build": "11.8",
+  "cudnn_version": 8700,
+  "cuda_available": true,
+  "gpu": "NVIDIA GeForce RTX 4090"
+}

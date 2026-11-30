@@ -1,0 +1,75 @@
+{
+  "experiment_id": "geo542_single_view_random_20261025",
+  "protocol": "geo542-single-view-v1",
+  "output_root": "outputs/geo542_course",
+  "source_outputs": "data/source_outputs",
+  "source_encoders": "data/source_encoders",
+  "families": [
+    "scratch",
+    "masked_reconstruction",
+    "contrastive_learning",
+    "vicreg",
+    "simsiam"
+  ],
+  "encoder_lrs": [
+    0,
+    1e-08,
+    3e-08,
+    1e-07,
+    3e-07,
+    1e-06,
+    3e-06,
+    1e-05,
+    3e-05
+  ],
+  "head_lrs": [
+    0.0001,
+    0.0003,
+    0.001
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "input_channels": 15,
+  "patch_size": 15,
+  "dropout": 0.3,
+  "weight_decay": 0.001,
+  "batch_size": 128,
+  "max_epochs": 100,
+  "patience": 7,
+  "auc_tolerance": 0.001,
+  "grad_clip_norm": 5.0,
+  "amp": true,
+  "workers": 3,
+  "minimum_free_gib": 30,
+  "logistic_C_grid": [
+    0.0001,
+    0.001,
+    0.01,
+    0.1,
+    1,
+    10,
+    100,
+    1000,
+    10000
+  ],
+  "logistic_max_iter": 10000,
+  "bootstrap_replicates": 1000,
+  "bootstrap_block_m": 2000,
+  "negative_sampling": "fixed_uniform_random_background_no_pu",
+  "ssl_scope": "target_region_transductive_existing_shared_encoders",
+  "test_scope": "fixed_spatial_holdout_previously_used_in_other_experiments_not_new_external_validation",
+  "cnn_selection": "inner_spatial_oof_mean_auc_and_monitor_stability_pareto_single_model_hv",
+  "logistic_selection": "maximum_inner_spatial_oof_auc_tie_smaller_C",
+  "prediction_stability": "1 - mean population prediction SD across 15 seed-fold CNN models",
+  "logistic_stability": "five_fold_models_only_no_independent_random_seed_variation"
+}

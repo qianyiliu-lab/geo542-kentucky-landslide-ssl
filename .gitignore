@@ -1,0 +1,30 @@
+# Data and weights are versioned separately in Google Drive.
+/data/
+/outputs/
+/figures/
+/checkpoints/
+/evaluation/data/
+/evaluation/reproduced/
+/evaluation/results/
+/Conditioning factor preparation/data/
+/Conditioning factor preparation/outputs/
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+*.pt
+*.pth
+*.dat
+*.npy
+*.npz
+*.tif
+*.tiff
+*.zip
+*.part*
+*.joblib
+*.pkl
+*.log
+.env*
+*.key
+*.pem
+AGENTS.md

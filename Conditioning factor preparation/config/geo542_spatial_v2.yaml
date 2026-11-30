@@ -1,0 +1,161 @@
+protocol_name: spatial_v2_random_main_20260929
+protocol_version: spatial-v2.1
+crs: EPSG:3088
+resolution_m: 10
+nodata: -9999
+paths:
+  raster_dir: Conditioning factor preparation/data/processed/modeling_10m/rasters_hybrid_13factor
+  positive_index: Conditioning factor preparation/data/processed/modeling_10m/kentucky_positive_center_index_10m_13factor.csv
+  boundary: Conditioning factor preparation/data/processed/boundary/kentucky_july2022_six_county_boundary_epsg3088.gpkg
+  valid_mask: Conditioning factor preparation/data/processed/modeling_10m/valid_all_factors_mask.tif
+  known_landslide_mask: Conditioning factor preparation/data/processed/modeling_10m/known_landslide_exclusion_mask.tif
+  outputs: outputs/spatial_v2_regenerated_ssl
+  checkpoints: outputs/spatial_v2_regenerated_ssl/checkpoints
+  figures: outputs/spatial_v2_regenerated_ssl/figures
+physical_factors:
+- aspect
+- bulk_density
+- clay_pct
+- elevation
+- field_capacity
+- ksat
+- ndvi_annual_mean_2015_2024
+- plan_curv
+- profile_curv
+- sand_pct
+- slope
+- spi_dinf
+- twi_dinf
+model_channels:
+- aspect_sin
+- aspect_cos
+- bulk_density
+- clay_pct
+- elevation
+- field_capacity
+- ksat
+- ndvi_annual_mean_2015_2024
+- plan_curv
+- profile_curv
+- sand_pct
+- slope
+- spi_dinf
+- twi_dinf
+- valid_context_mask
+input_contract:
+  n_physical_factors: 13
+  n_numerical_channels: 14
+  mask_channel_index: 14
+  in_channels: 15
+  local_size: 15
+  global_size: 31
+  global_patch_extent_m: 310
+spatial_partition:
+  target_test_fraction: 0.3
+  min_test_fraction: 0.25
+  max_test_fraction: 0.35
+  fixed_tile_size_m: 2500
+  tile_period_selection_rule: fixed_from_maximum_non_censored_factor_range
+  boundary_exclusion_m: 0
+  range_multipliers:
+  - 0.5
+  - 1.0
+  - 2.0
+  minimum_tile_size_m: 1000
+  tile_rounding_m: 500
+  n_offsets: 16
+  rotations_deg:
+  - 0
+  density_block_m: 2000
+  selection_seed: 42
+pu:
+  enabled: false
+ssl:
+  tasks:
+  - masked_reconstruction
+  - contrastive_learning
+  - vicreg
+  - simsiam
+  seeds:
+  - 42
+  - 43
+  - 44
+  n_unlabeled_centers: 50000
+  n_monitor_centers: 50000
+  max_epochs: 50
+  patience: 10
+  batch_size: 256
+  amp: true
+  weight_decay: 0.0001
+  learning_rates:
+    masked_reconstruction: 0.0001
+    contrastive_learning: 0.001
+    vicreg: 0.001
+    simsiam: 0.001
+  vicreg_weights:
+    invariance: 25
+    variance: 25
+    covariance: 1
+downstream:
+  model_families:
+  - scratch
+  - masked_reconstruction
+  - contrastive_learning
+  - vicreg
+  - simsiam
+  seeds:
+  - 42
+  - 43
+  - 44
+  n_inner_folds: 5
+  encoder_lrs:
+  - 0
+  - 1.0e-08
+  - 3.0e-08
+  - 1.0e-07
+  - 3.0e-07
+  - 1.0e-06
+  - 3.0e-06
+  - 1.0e-05
+  - 3.0e-05
+  head_lrs:
+  - 0.0001
+  - 0.0003
+  - 0.001
+  dropout: 0.3
+  weight_decay: 0.001
+  batch_size: 128
+  amp: true
+  grad_clip_norm: 5.0
+  max_epochs: 100
+  patience: 7
+  auc_tolerance: 0.001
+  epoch_selection_rule: global_max_auc_window_min_bce_v1
+  early_stopping_rule: legacy_auc_patience_anchor_bce_reset_v1
+  hv_reference:
+  - 0.5
+  - 0.5
+label_efficiency:
+  budgets_pct:
+  - 1
+  - 2.5
+  - 5
+  - 10
+  - 25
+  - 50
+  - 100
+interpretation:
+  ssl_scope: target_region_transductive
+  evaluation_scope: within_region_spatial_tiling_holdout
+  spatial_context_policy: shared_covariate_context_permitted
+  stage5c_included: false
+negative_sampling:
+  method: uniform_random_background_no_pu
+  seed: 42
+  replacement: false
+  resample: false
+  label_interpretation: background_samples_assigned_zero_not_verified_absences
+execution:
+  large_storage: outputs/spatial_v2_regenerated_ssl
+  max_training_workers: 3
+  minimum_free_gib: 30

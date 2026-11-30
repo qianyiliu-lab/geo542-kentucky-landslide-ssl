@@ -1,0 +1,323 @@
+--- original/scripts/15_run_kentucky_spatial_v2_ssl.py
++++ portable/scripts/15_run_kentucky_spatial_v2_ssl.py
+@@ -30,7 +30,7 @@
+     PROJECT_ROOT
+     / "Conditioning factor preparation"
+     / "config"
+-    / "kentucky_modeling_spatial_v2.yaml"
++    / "geo542_spatial_v2.yaml"
+ )
+ 
+ 
+--- original/scripts/analyze_geo542_single_view_results.py
++++ portable/scripts/analyze_geo542_single_view_results.py
+@@ -13,14 +13,15 @@
+ 
+ PROJECT = Path(__file__).resolve().parents[1]
+ sys.path.insert(0, str(PROJECT))
+-from src.geo542_single_view import load_config, output, scores, assert_selection_lock
++from src.geo542_single_view import load_config, output, scores, assert_selection_lock, DEFAULT_CONFIG
+ 
+ 
+ def main():
+     parser = argparse.ArgumentParser()
+     parser.add_argument("--output", type=Path)
++    parser.add_argument("--config", type=Path, default=DEFAULT_CONFIG)
+     args = parser.parse_args()
+-    cfg = load_config()
++    cfg = load_config(args.config)
+     root = output(cfg)
+     destination = args.output or root / "analysis_20261026"
+     destination = destination.resolve()
+--- original/scripts/evaluate_geo542_scratch_lr_diagnostic.py
++++ portable/scripts/evaluate_geo542_scratch_lr_diagnostic.py
+@@ -2,6 +2,7 @@
+ from __future__ import annotations
+ 
+ import json
++import argparse
+ from pathlib import Path
+ import sys
+ import time
+@@ -14,7 +15,7 @@
+ PROJECT = Path(__file__).resolve().parents[1]
+ sys.path.insert(0, str(PROJECT))
+ from src.geo542_single_view import (
+-    SingleViewResNet18, assert_selection_lock, choose_winners, dataset, digest,
++    SingleViewResNet18, assert_selection_lock, choose_winners, dataset, digest, DEFAULT_CONFIG,
+     job_valid, load_config, loader, output, predict, read_json, scores, write_json,
+ )
+ 
+@@ -37,9 +38,12 @@
+ 
+ 
+ def main():
++    parser = argparse.ArgumentParser()
++    parser.add_argument("--config", type=Path, default=DEFAULT_CONFIG)
++    args = parser.parse_args()
+     started = time.time()
+     torch.set_num_threads(4)
+-    cfg = load_config()
++    cfg = load_config(args.config)
+     root = output(cfg)
+     assert_selection_lock(cfg)
+     assert read_json(root / "final_evaluation/completion.json")["qa_passed"]
+--- original/scripts/qa_geo542_regional_mapping.py
++++ portable/scripts/qa_geo542_regional_mapping.py
+@@ -1,6 +1,7 @@
+ """Independent native-grid and held-out-location audit of course regional maps."""
+ from pathlib import Path
+ import json
++import argparse
+ import sys
+ import numpy as np
+ import pandas as pd
+@@ -9,16 +10,26 @@
+ from sklearn.metrics import roc_auc_score,log_loss
+ ROOT=Path(__file__).resolve().parents[1]
+ sys.path.insert(0,str(ROOT))
+-from src.geo542_single_view import load_config,assert_selection_lock,digest,write_json
++from src.geo542_single_view import load_config,assert_selection_lock,digest,write_json,DEFAULT_CONFIG
++from src.geo542_portable import load_reference_inference_config
+ from src.kentucky_spatial_v2_data import load_spatial_v2_config
+ from src.kentucky_spatial_v2_stage4 import _tile_windows
+-MAP=ROOT/'outputs/coursework_geo542_final_20261026/regional_mapping'
++DEFAULT_MAP=ROOT/'outputs/geo542_course/regional_mapping'
+ 
+ def main():
+-    cfg=load_config();lock=assert_selection_lock(cfg)
++    parser=argparse.ArgumentParser()
++    parser.add_argument('--config',type=Path,default=DEFAULT_CONFIG)
++    parser.add_argument('--spatial-config',type=Path,default=ROOT/'Conditioning factor preparation/config/geo542_spatial_v2.yaml')
++    parser.add_argument('--map-dir',type=Path,default=DEFAULT_MAP)
++    parser.add_argument('--reference-run',type=Path)
++    args=parser.parse_args()
++    MAP=args.map_dir.resolve()
++    cfg=(load_reference_inference_config(args.reference_run,args.config)
++         if args.reference_run else load_config(args.config))
++    lock=assert_selection_lock(cfg)
+     completion=json.loads((MAP/'completion.json').read_text())
+     assert completion['qa_passed'] and completion['selection_lock']==lock
+-    config=load_spatial_v2_config(ROOT/'Conditioning factor preparation/config/kentucky_spatial_v2_random_main_20260929.yaml')
++    config=load_spatial_v2_config(args.spatial_config)
+     test=pd.read_csv(Path(cfg['output_root'])/'final_evaluation/test_predictions.csv')
+     hist=pd.read_csv(MAP/'regional_histograms.csv')
+     rows=[];regional=[];n=0;lower_sd=0;lower_score=0
+--- original/scripts/run_geo542_regional_mapping.py
++++ portable/scripts/run_geo542_regional_mapping.py
+@@ -14,13 +14,15 @@
+ import torch
+ import joblib
+ from src.geo542_single_view import (load_config, assert_selection_lock, build_manifest,
+-    SingleViewResNet18, dataset, digest, write_json)
++    SingleViewResNet18, dataset, digest, write_json, DEFAULT_CONFIG)
++from src.geo542_portable import load_reference_inference_config
+ from src.kentucky_spatial_v2_data import load_spatial_v2_config
+ from src.kentucky_spatial_v2_stage4 import _factor_paths, _tile_windows
+ from src.kentucky_whole_region_inference import _read_reflect_window
+ 
+ ROOT = Path(__file__).resolve().parents[1]
+-DEST = ROOT/'outputs/coursework_geo542_final_20261026/regional_mapping'
++DEFAULT_DEST = ROOT/'outputs/geo542_course/regional_mapping'
++DEFAULT_SPATIAL_CONFIG = ROOT/'Conditioning factor preparation/config/geo542_spatial_v2.yaml'
+ NODATA = -9999.0
+ KEYS = ['logistic_mean','logistic_sd','scratch_mean','scratch_sd','vicreg_mean','vicreg_sd','delta_mean','delta_sd']
+ 
+@@ -87,20 +89,23 @@
+     return result
+ 
+ def run(args):
++    DEST = args.output.resolve()
+     DEST.mkdir(parents=True,exist_ok=True)
+     torch.set_num_threads(4)
+     torch.backends.cudnn.benchmark=True
+-    cfg=load_config()
++    cfg=(load_reference_inference_config(args.reference_run, args.config)
++         if args.reference_run else load_config(args.config))
+     lock=assert_selection_lock(cfg)
+-    spatial=load_spatial_v2_config(ROOT/'Conditioning factor preparation/config/kentucky_spatial_v2_random_main_20260929.yaml')
++    spatial=load_spatial_v2_config(args.spatial_config)
+     normpath=Path(cfg['output_root'])/'inputs/normalization_stats_10m_14numerical_aspect_cyclic.json'
+-    assert digest(normpath)==digest(spatial.paths.outputs/'stage0_protocol'/normpath.name)
++    assert digest(normpath)==digest(Path(cfg['source_outputs'])/'stage0_protocol'/normpath.name)
+     norm=json.loads(normpath.read_text())
+     means=np.array(norm['means'],dtype='float32');stds=np.array(norm['stds'],dtype='float32')
+     fitted,records=models(cfg)
+     print('Models loaded: 15 Scratch, 15 VICReg, 5 logistic.',flush=True)
+     contract=dict(protocol=cfg['protocol'],selection_lock=lock,checkpoints=records,
+-        normalization_sha256=digest(normpath),patch_size=15,population_sd=True,tile_size=args.tile_size)
++        normalization_sha256=digest(normpath),patch_size=15,population_sd=True,tile_size=args.tile_size,
++        input_origin=cfg.get('_reference_provenance', {'mode':'new_course_run','config_sha256':cfg['config_sha256']}))
+     path=DEST/'inference_contract.json'
+     if path.exists() and json.loads(path.read_text())!=contract: raise ValueError('Existing mapping contract differs')
+     write_json(path,contract)
+@@ -206,6 +211,10 @@
+ 
+ if __name__=='__main__':
+     parser=argparse.ArgumentParser()
++    parser.add_argument('--config',type=Path,default=DEFAULT_CONFIG)
++    parser.add_argument('--spatial-config',type=Path,default=DEFAULT_SPATIAL_CONFIG)
++    parser.add_argument('--output',type=Path,default=DEFAULT_DEST)
++    parser.add_argument('--reference-run',type=Path,help='Inference only: verify and use the archived original course models.')
+     parser.add_argument('--mode',choices=['preflight','benchmark','execute'],default='preflight')
+     parser.add_argument('--tile-size',type=int,default=256)
+     parser.add_argument('--batch-size',type=int,default=2048)
+--- original/src/geo542_single_view.py
++++ portable/src/geo542_single_view.py
+@@ -56,7 +56,9 @@
+     cfg = read_json(path)
+     cfg["config_path"] = str(Path(path).resolve())
+     cfg["config_sha256"] = digest(path)
+-    cfg["source_outputs"] = str((PROJECT / cfg["source_outputs"]).resolve())
++    # Portable copy: resolve storage roots against the repository, not the shell cwd.
++    for key in ("source_outputs", "source_encoders", "output_root"):
++        cfg[key] = str((PROJECT / cfg[key]).resolve())
+     return cfg
+ 
+ 
+--- original/configs/geo542_single_view_random_20261025.json
++++ portable/configs/geo542_single_view_random_20261025.json
+@@ -1,35 +1,75 @@
+-{
+-  "experiment_id": "geo542_single_view_random_20261025",
+-  "protocol": "geo542-single-view-v1",
+-  "output_root": "E:/Qianyi Liu Documents/2026 Classes/GEO542/coursework/GEO542/single_view_experiment_20261025",
+-  "source_outputs": "outputs/kentucky_six_county_10m/spatial_v2_random_main_20260929",
+-  "source_encoders": "E:/LSM_SSL_ResNet18_Project_random_main/spatial_v2_random_main_20260929/checkpoints/stage2_ssl_pretraining",
+-  "families": ["scratch", "masked_reconstruction", "contrastive_learning", "vicreg", "simsiam"],
+-  "encoder_lrs": [0, 1e-8, 3e-8, 1e-7, 3e-7, 1e-6, 3e-6, 1e-5, 3e-5],
+-  "head_lrs": [0.0001, 0.0003, 0.001],
+-  "seeds": [42, 43, 44],
+-  "folds": [0, 1, 2, 3, 4],
+-  "input_channels": 15,
+-  "patch_size": 15,
+-  "dropout": 0.3,
+-  "weight_decay": 0.001,
+-  "batch_size": 128,
+-  "max_epochs": 100,
+-  "patience": 7,
+-  "auc_tolerance": 0.001,
+-  "grad_clip_norm": 5.0,
+-  "amp": true,
+-  "workers": 3,
+-  "minimum_free_gib": 30,
+-  "logistic_C_grid": [0.0001, 0.001, 0.01, 0.1, 1, 10, 100, 1000, 10000],
+-  "logistic_max_iter": 10000,
+-  "bootstrap_replicates": 1000,
+-  "bootstrap_block_m": 2000,
+-  "negative_sampling": "fixed_uniform_random_background_no_pu",
+-  "ssl_scope": "target_region_transductive_existing_shared_encoders",
+-  "test_scope": "fixed_spatial_holdout_previously_used_in_other_experiments_not_new_external_validation",
+-  "cnn_selection": "inner_spatial_oof_mean_auc_and_monitor_stability_pareto_single_model_hv",
+-  "logistic_selection": "maximum_inner_spatial_oof_auc_tie_smaller_C",
+-  "prediction_stability": "1 - mean population prediction SD across 15 seed-fold CNN models",
+-  "logistic_stability": "five_fold_models_only_no_independent_random_seed_variation"
+-}
++{
++  "experiment_id": "geo542_single_view_random_20261025",
++  "protocol": "geo542-single-view-v1",
++  "output_root": "outputs/geo542_course",
++  "source_outputs": "data/source_outputs",
++  "source_encoders": "data/source_encoders",
++  "families": [
++    "scratch",
++    "masked_reconstruction",
++    "contrastive_learning",
++    "vicreg",
++    "simsiam"
++  ],
++  "encoder_lrs": [
++    0,
++    1e-08,
++    3e-08,
++    1e-07,
++    3e-07,
++    1e-06,
++    3e-06,
++    1e-05,
++    3e-05
++  ],
++  "head_lrs": [
++    0.0001,
++    0.0003,
++    0.001
++  ],
++  "seeds": [
++    42,
++    43,
++    44
++  ],
++  "folds": [
++    0,
++    1,
++    2,
++    3,
++    4
++  ],
++  "input_channels": 15,
++  "patch_size": 15,
++  "dropout": 0.3,
++  "weight_decay": 0.001,
++  "batch_size": 128,
++  "max_epochs": 100,
++  "patience": 7,
++  "auc_tolerance": 0.001,
++  "grad_clip_norm": 5.0,
++  "amp": true,
++  "workers": 3,
++  "minimum_free_gib": 30,
++  "logistic_C_grid": [
++    0.0001,
++    0.001,
++    0.01,
++    0.1,
++    1,
++    10,
++    100,
++    1000,
++    10000
++  ],
++  "logistic_max_iter": 10000,
++  "bootstrap_replicates": 1000,
++  "bootstrap_block_m": 2000,
++  "negative_sampling": "fixed_uniform_random_background_no_pu",
++  "ssl_scope": "target_region_transductive_existing_shared_encoders",
++  "test_scope": "fixed_spatial_holdout_previously_used_in_other_experiments_not_new_external_validation",
++  "cnn_selection": "inner_spatial_oof_mean_auc_and_monitor_stability_pareto_single_model_hv",
++  "logistic_selection": "maximum_inner_spatial_oof_auc_tie_smaller_C",
++  "prediction_stability": "1 - mean population prediction SD across 15 seed-fold CNN models",
++  "logistic_stability": "five_fold_models_only_no_independent_random_seed_variation"
++}
+--- original/Conditioning factor preparation/config/kentucky_spatial_v2_random_main_20260929.yaml
++++ portable/Conditioning factor preparation/config/geo542_spatial_v2.yaml
+@@ -9,9 +9,9 @@
+   boundary: Conditioning factor preparation/data/processed/boundary/kentucky_july2022_six_county_boundary_epsg3088.gpkg
+   valid_mask: Conditioning factor preparation/data/processed/modeling_10m/valid_all_factors_mask.tif
+   known_landslide_mask: Conditioning factor preparation/data/processed/modeling_10m/known_landslide_exclusion_mask.tif
+-  outputs: D:\SBU first year\First year paper\LSM_SSL_ResNet18_Project\outputs\kentucky_six_county_10m\spatial_v2_random_main_20260929
+-  checkpoints: E:\LSM_SSL_ResNet18_Project_random_main\spatial_v2_random_main_20260929\checkpoints
+-  figures: D:\SBU first year\First year paper\LSM_SSL_ResNet18_Project\figures\kentucky_six_county_10m\spatial_v2_random_main_20260929
++  outputs: outputs/spatial_v2_regenerated_ssl
++  checkpoints: outputs/spatial_v2_regenerated_ssl/checkpoints
++  figures: outputs/spatial_v2_regenerated_ssl/figures
+ physical_factors:
+ - aspect
+ - bulk_density
+@@ -155,16 +155,7 @@
+   replacement: false
+   resample: false
+   label_interpretation: background_samples_assigned_zero_not_verified_absences
+-adoption:
+-  read_only_config: D:\SBU first year\First year paper\LSM_SSL_ResNet18_Project\Conditioning
+-    factor preparation\config\kentucky_random_negative_spatial_v2_20260921.yaml
+-  read_only_outputs: D:\SBU first year\First year paper\LSM_SSL_ResNet18_Project\outputs\kentucky_six_county_10m\spatial_v2_random_negative_20260921
+-  read_only_checkpoints: D:\SBU first year\First year paper\LSM_SSL_ResNet18_Project\checkpoints\kentucky_six_county_10m\spatial_v2_random_negative_20260921
+-  full_stage3_retraining: false
+-  ssl_retraining: false
+-  outer_test_status: previously_evaluated_exploratory_cohort_not_new_independent_confirmation
+-  publication_status: candidate_pending_scientific_and_visual_QA
+ execution:
+-  large_storage: E:\LSM_SSL_ResNet18_Project_random_main\spatial_v2_random_main_20260929
++  large_storage: outputs/spatial_v2_regenerated_ssl
+   max_training_workers: 3
+   minimum_free_gib: 30

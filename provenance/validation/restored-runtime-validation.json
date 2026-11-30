@@ -1,0 +1,118 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "course_preflight",
+      "command": [
+        "python",
+        "scripts/run_geo542_single_view.py",
+        "--mode",
+        "preflight",
+        "--device",
+        "cpu"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 6.2030000002123415
+    },
+    {
+      "name": "prepare_ssl_frozen_inputs",
+      "command": [
+        "python",
+        "scripts/prepare_geo542_ssl_inputs.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.8429999998770654
+    },
+    {
+      "name": "upstream_ssl_preflight",
+      "command": [
+        "python",
+        "scripts/15_run_kentucky_spatial_v2_ssl.py",
+        "--mode",
+        "preflight"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.7820000001229346
+    },
+    {
+      "name": "reference_map_64_patch_preflight",
+      "command": [
+        "python",
+        "scripts/run_geo542_regional_mapping.py",
+        "--mode",
+        "preflight",
+        "--reference-run",
+        "data/reference_run",
+        "--output",
+        "<validation-output>/reference-map-preflight"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 9.32799999974668
+    }
+  ],
+  "training_executed": false,
+  "full_regional_mapping_executed": false,
+  "course_preflight": {
+    "qa_passed": true,
+    "experiment_id": "geo542_single_view_random_20261025",
+    "config_sha256": "ede3e0b5e4df0aa9f0efd1257cff7446752aa92cbbe2a346b557477291095512",
+    "n_development": 12928,
+    "n_test": 5554,
+    "n_monitor": 34927,
+    "folds": [
+      {
+        "fold": 0,
+        "train_n": 10365,
+        "validation_n": 2563
+      },
+      {
+        "fold": 1,
+        "train_n": 10248,
+        "validation_n": 2680
+      },
+      {
+        "fold": 2,
+        "train_n": 10338,
+        "validation_n": 2590
+      },
+      {
+        "fold": 3,
+        "train_n": 10394,
+        "validation_n": 2534
+      },
+      {
+        "fold": 4,
+        "train_n": 10367,
+        "validation_n": 2561
+      }
+    ],
+    "cnn_jobs": 2025,
+    "cnn_settings": 135,
+    "input_shape": [
+      15,
+      15,
+      15
+    ],
+    "global_cache_accessed": false,
+    "test_features_or_scores_accessed": false,
+    "test_metadata_inspected_for_split_qa": true,
+    "source_encoders": 12,
+    "free_gib": 182.08563995361328
+  },
+  "reference_mapping_preflight": {
+    "passed": true,
+    "patch_max_absolute_error": 0.0,
+    "test_prediction_max_absolute_errors": {
+      "scratch_mean": 0.00017905995407108133,
+      "scratch_sd": 0.00016950778583908754,
+      "vicreg_mean": 6.514845581051532e-05,
+      "vicreg_sd": 9.531488132476229e-05,
+      "logistic_mean": 2.6688067755742395e-08,
+      "logistic_sd": 9.1088057929678e-10
+    },
+    "test_locations": 64,
+    "amp_tolerance": 0.001,
+    "expected_valid_pixels": 62292870
+  },
+  "path_presentation": "Executable path and local validation-output path replaced by portable labels; measured results unchanged."
+}

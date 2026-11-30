@@ -1,0 +1,50 @@
+[
+  {
+    "path": "evaluation/reproduce.py",
+    "bytes": 5596,
+    "sha256": "d3704fa919cff3b743d49955189cf9263024d956078175486505d9095c5fd7f0",
+    "copied_unchanged": true
+  },
+  {
+    "path": "evaluation/prepare_inputs.py",
+    "bytes": 2586,
+    "sha256": "b5869ca90b30e8b3e3eefeab94cb34f505470055a41cc4ce499b3d3d6df1c2ed",
+    "copied_unchanged": true
+  },
+  {
+    "data_bundle_path": "evaluation/data/paper_class_decisions.csv",
+    "bytes": 1050,
+    "sha256": "43c7fc5e95b70a87c59e9184ea7c5c862c73e134ded8f00f6f365d43fc70bcfe",
+    "copied_unchanged": true
+  },
+  {
+    "data_bundle_path": "evaluation/data/paper_paired_intervals.csv",
+    "bytes": 1331,
+    "sha256": "02ce3a61d731aa60b387a2bfd3d5205bc9823a2342b8fbedf161976c83ed36c0",
+    "copied_unchanged": true
+  },
+  {
+    "data_bundle_path": "evaluation/data/paper_regional_summary.csv",
+    "bytes": 610,
+    "sha256": "6d298bbe88e678402fa98ad144d0d4a951ddb4d8e725d0fb0b0a244ec2fb64ff",
+    "copied_unchanged": true
+  },
+  {
+    "data_bundle_path": "evaluation/data/paper_test_metrics.csv",
+    "bytes": 2648,
+    "sha256": "7a86c4778aa9aa0e3f90c8a066d86ab012f1e665ab4424c3be8398c572fea2aa",
+    "copied_unchanged": true
+  },
+  {
+    "data_bundle_path": "evaluation/data/raster_window_totals.csv",
+    "bytes": 35801,
+    "sha256": "17d9e45458525ef2cf9f316ae038699542f19725191d9006db8eef06406d7b5c",
+    "copied_unchanged": true
+  },
+  {
+    "data_bundle_path": "evaluation/data/test_sites.csv",
+    "bytes": 863633,
+    "sha256": "fe1f6348ee92c52bbf82743989d172e2da9ad415179df0c3bbdae38ca1071e04",
+    "copied_unchanged": true
+  }
+]

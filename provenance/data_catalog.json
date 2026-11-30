@@ -1,0 +1,882 @@
+{
+  "schema_version": 1,
+  "snapshot": "2026-11-30",
+  "archives": [
+    {
+      "key": "kentucky",
+      "name": "Kentucky-SSL-Six-County-10m-Conditioning-Factors-and-Landslide-Inventory_2026-11-12.zip",
+      "bytes": 2562324392,
+      "sha256": "e3304e1082693b47e9d050223f50be5a32f2a7908b7e4e57411e68e689ef5a32",
+      "url": "https://drive.google.com/file/d/11nMkJZ78IZCsRtPareXZNmsxDT3Ikxi0/view?usp=drivesdk",
+      "files": [
+        {
+          "archive_path": "Conditioning factor preparation/data/processed/modeling_10m/rasters_hybrid_13factor/aspect_10m.tif",
+          "destination": "Conditioning factor preparation/data/processed/modeling_10m/rasters_hybrid_13factor/aspect_10m.tif",
+          "bytes": 267903320,
+          "sha256": "6ed54be0e6777bc98cec763aa90b658a43cae2eaed00ac32f679607c18bc16e5"
+        },
+        {
+          "archive_path": "Conditioning factor preparation/data/processed/modeling_10m/rasters_hybrid_13factor/bulk_density_10m.tif",
+          "destination": "Conditioning factor preparation/data/processed/modeling_10m/rasters_hybrid_13factor/bulk_density_10m.tif",
+          "bytes": 83591988,
+          "sha256": "f2ed639371fbf12210ae473250644de428e8dea07554469bb2bd108a22403cb4"
+        },
+        {
+          "archive_path": "Conditioning factor preparation/data/processed/modeling_10m/rasters_hybrid_13factor/clay_pct_10m.tif",
+          "destination": "Conditioning factor preparation/data/processed/modeling_10m/rasters_hybrid_13factor/clay_pct_10m.tif",
+          "bytes": 92708898,
+          "sha256": "3d66fcd67cdbd8ac097a3d79149b3ce3032b65737d7205e3756ff89a821ce9e4"
+        },
+        {
+          "archive_path": "Conditioning factor preparation/data/processed/modeling_10m/rasters_hybrid_13factor/elevation_10m.tif",
+          "destination": "Conditioning factor preparation/data/processed/modeling_10m/rasters_hybrid_13factor/elevation_10m.tif",
+          "bytes": 233766796,
+          "sha256": "f269d89432cf73b57dfecb2cc02537011c40742de91571aecde1663465d8f488"
+        },
+        {
+          "archive_path": "Conditioning factor preparation/data/processed/modeling_10m/rasters_hybrid_13factor/field_capacity_10m.tif",
+          "destination": "Conditioning factor preparation/data/processed/modeling_10m/rasters_hybrid_13factor/field_capacity_10m.tif",
+          "bytes": 92711474,
+          "sha256": "ee37f101c4fcc7d30b784741c226e24a14104d44381b8d1b6db33f3abd652746"
+        },
+        {
+          "archive_path": "Conditioning factor preparation/data/processed/modeling_10m/rasters_hybrid_13factor/ksat_10m.tif",
+          "destination": "Conditioning factor preparation/data/processed/modeling_10m/rasters_hybrid_13factor/ksat_10m.tif",
+          "bytes": 95383384,
+          "sha256": "9ca96d821a88aa9bab8377d622816139816bc270fab033e3f090e650aeb9b787"
+        },
+        {
+          "archive_path": "Conditioning factor preparation/data/processed/modeling_10m/rasters_hybrid_13factor/ndvi_annual_mean_2015_2024_10m.tif",
+          "destination": "Conditioning factor preparation/data/processed/modeling_10m/rasters_hybrid_13factor/ndvi_annual_mean_2015_2024_10m.tif",
+          "bytes": 89582814,
+          "sha256": "5a29e228b2e2364436d9d3f281cf415b231de1c42cf0ac011021363d84916f6b"
+        },
+        {
+          "archive_path": "Conditioning factor preparation/data/processed/modeling_10m/rasters_hybrid_13factor/plan_curv_10m.tif",
+          "destination": "Conditioning factor preparation/data/processed/modeling_10m/rasters_hybrid_13factor/plan_curv_10m.tif",
+          "bytes": 302227402,
+          "sha256": "1bc19b396b10c8b03f9a7e7eb561834d77bc974dcb34a174e81af946d25d88f7"
+        },
+        {
+          "archive_path": "Conditioning factor preparation/data/processed/modeling_10m/rasters_hybrid_13factor/profile_curv_10m.tif",
+          "destination": "Conditioning factor preparation/data/processed/modeling_10m/rasters_hybrid_13factor/profile_curv_10m.tif",
+          "bytes": 301841155,
+          "sha256": "305d70861bb62ac522481622e6182b1f0504a6a5db0c16c1184292eb2253ac00"
+        },
+        {
+          "archive_path": "Conditioning factor preparation/data/processed/modeling_10m/rasters_hybrid_13factor/sand_pct_10m.tif",
+          "destination": "Conditioning factor preparation/data/processed/modeling_10m/rasters_hybrid_13factor/sand_pct_10m.tif",
+          "bytes": 93258768,
+          "sha256": "c3dfc73271369649c197414e77beac0f6bfdacaf4d16187b614032d1d970caad"
+        },
+        {
+          "archive_path": "Conditioning factor preparation/data/processed/modeling_10m/rasters_hybrid_13factor/slope_10m.tif",
+          "destination": "Conditioning factor preparation/data/processed/modeling_10m/rasters_hybrid_13factor/slope_10m.tif",
+          "bytes": 273687206,
+          "sha256": "3040405b03d2afb4e62a92824d9df561c5096af21601c23804126e5da1bed337"
+        },
+        {
+          "archive_path": "Conditioning factor preparation/data/processed/modeling_10m/rasters_hybrid_13factor/spi_dinf_10m.tif",
+          "destination": "Conditioning factor preparation/data/processed/modeling_10m/rasters_hybrid_13factor/spi_dinf_10m.tif",
+          "bytes": 273485222,
+          "sha256": "b83bf34f1e0f4add5106f483d415e8a37b7fd1426e425deffc9648cf715554ff"
+        },
+        {
+          "archive_path": "Conditioning factor preparation/data/processed/modeling_10m/rasters_hybrid_13factor/twi_dinf_10m.tif",
+          "destination": "Conditioning factor preparation/data/processed/modeling_10m/rasters_hybrid_13factor/twi_dinf_10m.tif",
+          "bytes": 267914088,
+          "sha256": "14d158c75274ea59b57726abc115310af1981b9b15e3da23d8f6a35e71c07a7e"
+        },
+        {
+          "archive_path": "Conditioning factor preparation/data/processed/modeling_10m/kentucky_positive_center_index_10m_13factor.csv",
+          "destination": "Conditioning factor preparation/data/processed/modeling_10m/kentucky_positive_center_index_10m_13factor.csv",
+          "bytes": 5664077,
+          "sha256": "2c9786101a6f80659819fd5b334a8a0b3935e75c73b01c07c31a9dee36ad1f1e"
+        },
+        {
+          "archive_path": "Conditioning factor preparation/data/processed/boundary/kentucky_july2022_six_county_boundary_epsg3088.gpkg",
+          "destination": "Conditioning factor preparation/data/processed/boundary/kentucky_july2022_six_county_boundary_epsg3088.gpkg",
+          "bytes": 675840,
+          "sha256": "73d6def338dc0d49ed098b271073054d73c45d9a731a38374d5e29e3046b3788"
+        },
+        {
+          "archive_path": "Conditioning factor preparation/data/processed/modeling_10m/valid_all_factors_mask.tif",
+          "destination": "Conditioning factor preparation/data/processed/modeling_10m/valid_all_factors_mask.tif",
+          "bytes": 524463,
+          "sha256": "fd784da7efcb94444c4c24d3a87a3ca6cb9d65b10d55dd0bf10e8adaf16523df"
+        },
+        {
+          "archive_path": "Conditioning factor preparation/data/processed/modeling_10m/known_landslide_exclusion_mask.tif",
+          "destination": "Conditioning factor preparation/data/processed/modeling_10m/known_landslide_exclusion_mask.tif",
+          "bytes": 692492,
+          "sha256": "326aca6de580bd2c9b94a13e3804583d9543ce2a570ec21c18b6a80978cb3bec"
+        },
+        {
+          "archive_path": "outputs/kentucky_six_county_10m/spatial_v2_random_main_20260929/stage1_spatial_partition/outer_positive_split_assignment.csv",
+          "destination": "outputs/kentucky_six_county_10m/spatial_v2_random_main_20260929/stage1_spatial_partition/outer_positive_split_assignment.csv",
+          "bytes": 6560494,
+          "sha256": "e3854be45080513fae6afce62a9d75766caffe33ec2ae546ec71f792f4a494ab"
+        },
+        {
+          "archive_path": "outputs/kentucky_six_county_10m/spatial_v2_random_main_20260929/stage1_spatial_partition/selected_outer_partition.json",
+          "destination": "outputs/kentucky_six_county_10m/spatial_v2_random_main_20260929/stage1_spatial_partition/selected_outer_partition.json",
+          "bytes": 2009,
+          "sha256": "2062ae6b81b69b0481bf5163afd073b3a730f87bc5d79476629eca98816b01c7"
+        },
+        {
+          "archive_path": "outputs/kentucky_six_county_10m/spatial_v2_random_main_20260929/stage0_protocol/normalization_stats_10m_14numerical_aspect_cyclic.json",
+          "destination": "outputs/kentucky_six_county_10m/spatial_v2_random_main_20260929/stage0_protocol/normalization_stats_10m_14numerical_aspect_cyclic.json",
+          "bytes": 1578,
+          "sha256": "53b5e22358887538b9e78874a6bcfbdf24c3395a55dba69b78f9078b22a451de"
+        }
+      ]
+    },
+    {
+      "key": "training",
+      "name": "GEO542-Kentucky-SSL-Training-Inputs_2026-11-30.zip",
+      "bytes": 2121979945,
+      "sha256": "d9beb426af6d7dc8ed6a9311af696b1e3acbd468589d29f1bb42350fa17003b8",
+      "parts": [
+        {
+          "name": "GEO542-Kentucky-SSL-Training-Inputs_2026-11-30.zip.part001",
+          "bytes": 100663296,
+          "sha256": "7b608eea3eec586ee5e395e749c6ecf7ab6291c17079c668083cc6123d6ab8a8",
+          "drive_id": "1glSAmshvceG3qLFDICrToKcag-lKNEGZ",
+          "url": "https://drive.google.com/file/d/1glSAmshvceG3qLFDICrToKcag-lKNEGZ/view?usp=drivesdk"
+        },
+        {
+          "name": "GEO542-Kentucky-SSL-Training-Inputs_2026-11-30.zip.part002",
+          "bytes": 100663296,
+          "sha256": "ae455a45c095aa95544cff8f6497bc2d40741485af4fc135b45010c0d4e8816c",
+          "drive_id": "1hfHgwnnpyCfh05_78tI7W1MzBncTJYmJ",
+          "url": "https://drive.google.com/file/d/1hfHgwnnpyCfh05_78tI7W1MzBncTJYmJ/view?usp=drivesdk"
+        },
+        {
+          "name": "GEO542-Kentucky-SSL-Training-Inputs_2026-11-30.zip.part003",
+          "bytes": 100663296,
+          "sha256": "e210b21119a16451328fc573c9878a77d8351cfc9902c99adfd492d99bbd4738",
+          "drive_id": "1qfF3NUvHUwpJRvnrTYiZq_VwYnks_LtI",
+          "url": "https://drive.google.com/file/d/1qfF3NUvHUwpJRvnrTYiZq_VwYnks_LtI/view?usp=drivesdk"
+        },
+        {
+          "name": "GEO542-Kentucky-SSL-Training-Inputs_2026-11-30.zip.part004",
+          "bytes": 100663296,
+          "sha256": "8ab75c1635bda935d03bbd1ef2ae45727c1e7c3d1603e1e21757a86631b4d854",
+          "drive_id": "1xB9nb8YxAZi6W6QmTYFhbHD3O6dl17Xb",
+          "url": "https://drive.google.com/file/d/1xB9nb8YxAZi6W6QmTYFhbHD3O6dl17Xb/view?usp=drivesdk"
+        },
+        {
+          "name": "GEO542-Kentucky-SSL-Training-Inputs_2026-11-30.zip.part005",
+          "bytes": 100663296,
+          "sha256": "cbea578831c905c70b4ac18ebac79abd5522e63305e7de1c5d4e7d1872b41c06",
+          "drive_id": "18LI_MgX7x3C_FH8Bh4lxO3GtdAq8qGSC",
+          "url": "https://drive.google.com/file/d/18LI_MgX7x3C_FH8Bh4lxO3GtdAq8qGSC/view?usp=drivesdk"
+        },
+        {
+          "name": "GEO542-Kentucky-SSL-Training-Inputs_2026-11-30.zip.part006",
+          "bytes": 100663296,
+          "sha256": "4ff8b048ea0348fd526bee98e81288b3c4fe79397d55194e83d216bbf8a156be",
+          "drive_id": "1C47Q-xRLjVRzHIL2CmL-bSr8a4-Sz78X",
+          "url": "https://drive.google.com/file/d/1C47Q-xRLjVRzHIL2CmL-bSr8a4-Sz78X/view?usp=drivesdk"
+        },
+        {
+          "name": "GEO542-Kentucky-SSL-Training-Inputs_2026-11-30.zip.part007",
+          "bytes": 100663296,
+          "sha256": "70df38e11ca95a1a126dad1394bc186a29d161ec74c4197c8e2f3e3630919670",
+          "drive_id": "1fq_mtVTrdTq1WddYzGyPOV-0paYnr-oa",
+          "url": "https://drive.google.com/file/d/1fq_mtVTrdTq1WddYzGyPOV-0paYnr-oa/view?usp=drivesdk"
+        },
+        {
+          "name": "GEO542-Kentucky-SSL-Training-Inputs_2026-11-30.zip.part008",
+          "bytes": 100663296,
+          "sha256": "d5a43d31250ee1631a9fdf14a1c2ec95c0a3c51fd5af4ecf6a04a32e87620957",
+          "drive_id": "1pAOW-amuN1eDZr7hmzigMpsuSAJtQt7o",
+          "url": "https://drive.google.com/file/d/1pAOW-amuN1eDZr7hmzigMpsuSAJtQt7o/view?usp=drivesdk"
+        },
+        {
+          "name": "GEO542-Kentucky-SSL-Training-Inputs_2026-11-30.zip.part009",
+          "bytes": 100663296,
+          "sha256": "24781bb4d053db501452f704396d34fb36fb1a21f4511e9841725d9daea3ca9b",
+          "drive_id": "1aOoouENh3LTFt11vkkLub3jkLIV1AHiM",
+          "url": "https://drive.google.com/file/d/1aOoouENh3LTFt11vkkLub3jkLIV1AHiM/view?usp=drivesdk"
+        },
+        {
+          "name": "GEO542-Kentucky-SSL-Training-Inputs_2026-11-30.zip.part010",
+          "bytes": 100663296,
+          "sha256": "d1ee03416e76ac7c6ad717399513deea003e77d4ca48327a11fbb84046abb881",
+          "drive_id": "1UST8tNbyXu0J_jp0c59c5CloIdgjFfYV",
+          "url": "https://drive.google.com/file/d/1UST8tNbyXu0J_jp0c59c5CloIdgjFfYV/view?usp=drivesdk"
+        },
+        {
+          "name": "GEO542-Kentucky-SSL-Training-Inputs_2026-11-30.zip.part011",
+          "bytes": 100663296,
+          "sha256": "53c3a5a8602ad11411d3f6cf0475d645fc28587db45ef89ecbfe6b3bde3f1962",
+          "drive_id": "1_AmaHMKkBU4Jsf_T9Klc9LfetAeUwzGV",
+          "url": "https://drive.google.com/file/d/1_AmaHMKkBU4Jsf_T9Klc9LfetAeUwzGV/view?usp=drivesdk"
+        },
+        {
+          "name": "GEO542-Kentucky-SSL-Training-Inputs_2026-11-30.zip.part012",
+          "bytes": 100663296,
+          "sha256": "cfbae8eef8f0724f12d52c494df35b330cd9c90f6e3659776e42172bc15577dd",
+          "drive_id": "1opw1qnknCRFJLaJZXpNTCBvfxCNOLCSy",
+          "url": "https://drive.google.com/file/d/1opw1qnknCRFJLaJZXpNTCBvfxCNOLCSy/view?usp=drivesdk"
+        },
+        {
+          "name": "GEO542-Kentucky-SSL-Training-Inputs_2026-11-30.zip.part013",
+          "bytes": 100663296,
+          "sha256": "8a683147a565280102680ca9c3c50bab69b6408d996a3b7988f2352237186a36",
+          "drive_id": "1qS8k-1B2Kte1CR332bAu-TGMkh5Vwvp5",
+          "url": "https://drive.google.com/file/d/1qS8k-1B2Kte1CR332bAu-TGMkh5Vwvp5/view?usp=drivesdk"
+        },
+        {
+          "name": "GEO542-Kentucky-SSL-Training-Inputs_2026-11-30.zip.part014",
+          "bytes": 100663296,
+          "sha256": "ef80763d3e8ca1280767d36017faf0be3acf70a516dffec6ab19720ac6a63053",
+          "drive_id": "17LQ4luS095eOzsb7uFUAKMGWoWTv0zUj",
+          "url": "https://drive.google.com/file/d/17LQ4luS095eOzsb7uFUAKMGWoWTv0zUj/view?usp=drivesdk"
+        },
+        {
+          "name": "GEO542-Kentucky-SSL-Training-Inputs_2026-11-30.zip.part015",
+          "bytes": 100663296,
+          "sha256": "f5e0f57e64c2f018dbc655f4d796ebb76a2684d6f9fa6c5a53450c7284d7f946",
+          "drive_id": "13D5VEv7dGqzoQ49Y9QNit94G9n2eKIB2",
+          "url": "https://drive.google.com/file/d/13D5VEv7dGqzoQ49Y9QNit94G9n2eKIB2/view?usp=drivesdk"
+        },
+        {
+          "name": "GEO542-Kentucky-SSL-Training-Inputs_2026-11-30.zip.part016",
+          "bytes": 100663296,
+          "sha256": "d87d165a4a4ce8163021a03bf258f82395dfe806ddd1b8c3a7e4ea776ede1e9c",
+          "drive_id": "17i0HAsNcceouGm4gLGRWoS-ColxCTAiy",
+          "url": "https://drive.google.com/file/d/17i0HAsNcceouGm4gLGRWoS-ColxCTAiy/view?usp=drivesdk"
+        },
+        {
+          "name": "GEO542-Kentucky-SSL-Training-Inputs_2026-11-30.zip.part017",
+          "bytes": 100663296,
+          "sha256": "47f88b6b21d1076672559bf5033e2c62a00ecdf198a6f070fc4a39ca2acb39dd",
+          "drive_id": "1DN5387Py62dkS9AaEqxHSAMEBP1eOVtT",
+          "url": "https://drive.google.com/file/d/1DN5387Py62dkS9AaEqxHSAMEBP1eOVtT/view?usp=drivesdk"
+        },
+        {
+          "name": "GEO542-Kentucky-SSL-Training-Inputs_2026-11-30.zip.part018",
+          "bytes": 100663296,
+          "sha256": "060269f51c29f25a46b05622a913613623374429adf7c1c22a7ae7ad43755e1e",
+          "drive_id": "1zvgKk2ejifchiFf6B3-4nG_nvwigwf_p",
+          "url": "https://drive.google.com/file/d/1zvgKk2ejifchiFf6B3-4nG_nvwigwf_p/view?usp=drivesdk"
+        },
+        {
+          "name": "GEO542-Kentucky-SSL-Training-Inputs_2026-11-30.zip.part019",
+          "bytes": 100663296,
+          "sha256": "4bb8b04276efe0f90e4733b3d3c39804ebff9070ce65830a8ea78b251b4cdbba",
+          "drive_id": "1qxEehWSx3BEwxe93Ng-H7xOwfxIDZMyl",
+          "url": "https://drive.google.com/file/d/1qxEehWSx3BEwxe93Ng-H7xOwfxIDZMyl/view?usp=drivesdk"
+        },
+        {
+          "name": "GEO542-Kentucky-SSL-Training-Inputs_2026-11-30.zip.part020",
+          "bytes": 100663296,
+          "sha256": "95a056666e65b9b929066065648c66161b43ac247cb017bddebbe76cd7fd5014",
+          "drive_id": "11rXEq0eOnP408k4KtLw7CBYpofnrXfI3",
+          "url": "https://drive.google.com/file/d/11rXEq0eOnP408k4KtLw7CBYpofnrXfI3/view?usp=drivesdk"
+        },
+        {
+          "name": "GEO542-Kentucky-SSL-Training-Inputs_2026-11-30.zip.part021",
+          "bytes": 100663296,
+          "sha256": "e13fc5825b6d2275604da4580774b579d664dbac19251d24b0a06f05fb66397b",
+          "drive_id": "1mDRo1nyd2i5hlQ9tEFnc5byBZwAPhX27",
+          "url": "https://drive.google.com/file/d/1mDRo1nyd2i5hlQ9tEFnc5byBZwAPhX27/view?usp=drivesdk"
+        },
+        {
+          "name": "GEO542-Kentucky-SSL-Training-Inputs_2026-11-30.zip.part022",
+          "bytes": 8050729,
+          "sha256": "9fa4bb8e895e8ee98f49e390ca8a3b1efc3860411d0c17d6e9259029c8e595ee",
+          "drive_id": "1L0F9r63FCWqyBumFlyr4ji92IiacizXx",
+          "url": "https://drive.google.com/file/d/1L0F9r63FCWqyBumFlyr4ji92IiacizXx/view?usp=drivesdk"
+        }
+      ],
+      "folder_url": "https://drive.google.com/drive/folders/1-UAPaRbbj0VFvi-y4f9f-Kjx3baVPWRj",
+      "files": [
+        {
+          "archive_path": "data/source_encoders/contrastive_learning/seed_42/encoder_best.pt",
+          "destination": "data/source_encoders/contrastive_learning/seed_42/encoder_best.pt",
+          "bytes": 143199496,
+          "sha256": "fdee0ee6b680e6045319d2245a755afc85e71573a86a423f1343e283bfe8c47d"
+        },
+        {
+          "archive_path": "data/source_encoders/contrastive_learning/seed_43/encoder_best.pt",
+          "destination": "data/source_encoders/contrastive_learning/seed_43/encoder_best.pt",
+          "bytes": 143199496,
+          "sha256": "b8990788cb8febd3b4e9c2a3d9f06b61aafd07e96fd723589969934439080551"
+        },
+        {
+          "archive_path": "data/source_encoders/contrastive_learning/seed_44/encoder_best.pt",
+          "destination": "data/source_encoders/contrastive_learning/seed_44/encoder_best.pt",
+          "bytes": 143199496,
+          "sha256": "01b6d7e80061db682abd56f4b83eda064defbcaa1e117d692e2863d658a7de69"
+        },
+        {
+          "archive_path": "data/source_encoders/masked_reconstruction/seed_42/encoder_best.pt",
+          "destination": "data/source_encoders/masked_reconstruction/seed_42/encoder_best.pt",
+          "bytes": 154738238,
+          "sha256": "3ff67fce38ff00a70d69ff1a13be3f2cf9807c1f72b15c5553588c9402f06978"
+        },
+        {
+          "archive_path": "data/source_encoders/masked_reconstruction/seed_43/encoder_best.pt",
+          "destination": "data/source_encoders/masked_reconstruction/seed_43/encoder_best.pt",
+          "bytes": 154738238,
+          "sha256": "d7e26f1c201cd924a00de86e6fc472414d1e937eb962b87e5674a958c58dc126"
+        },
+        {
+          "archive_path": "data/source_encoders/masked_reconstruction/seed_44/encoder_best.pt",
+          "destination": "data/source_encoders/masked_reconstruction/seed_44/encoder_best.pt",
+          "bytes": 154738238,
+          "sha256": "b302d2a57df0a9e523ecdf136a17604357f254b3e1387957b333b042906fc125"
+        },
+        {
+          "archive_path": "data/source_encoders/simsiam/seed_42/encoder_best.pt",
+          "destination": "data/source_encoders/simsiam/seed_42/encoder_best.pt",
+          "bytes": 159475372,
+          "sha256": "8e4bcf12f8c72f0794c30076525420405e20bf7aa6aa36aa1b65f923ba505a25"
+        },
+        {
+          "archive_path": "data/source_encoders/simsiam/seed_43/encoder_best.pt",
+          "destination": "data/source_encoders/simsiam/seed_43/encoder_best.pt",
+          "bytes": 159475372,
+          "sha256": "3f6e3085f3be87ed933e69d564fc167b5cbbdfdf19b0f7384ed0a09b2f04d2e4"
+        },
+        {
+          "archive_path": "data/source_encoders/simsiam/seed_44/encoder_best.pt",
+          "destination": "data/source_encoders/simsiam/seed_44/encoder_best.pt",
+          "bytes": 159475372,
+          "sha256": "81739c0e6fd73fdc743dcc559181d97d22d8ec62e034307c74723acc21157230"
+        },
+        {
+          "archive_path": "data/source_encoders/vicreg/seed_42/encoder_best.pt",
+          "destination": "data/source_encoders/vicreg/seed_42/encoder_best.pt",
+          "bytes": 157365759,
+          "sha256": "d322a556b3808debc1d9a03c3139566b2ec5957ed31ae9b046fe824ca7c01de0"
+        },
+        {
+          "archive_path": "data/source_encoders/vicreg/seed_43/encoder_best.pt",
+          "destination": "data/source_encoders/vicreg/seed_43/encoder_best.pt",
+          "bytes": 157365759,
+          "sha256": "9974da1fcc25ca1418b9973d30cc0a708d7fd3376129037e2fb27d85853f49f5"
+        },
+        {
+          "archive_path": "data/source_encoders/vicreg/seed_44/encoder_best.pt",
+          "destination": "data/source_encoders/vicreg/seed_44/encoder_best.pt",
+          "bytes": 157365759,
+          "sha256": "0ea59c123a986f559fe4308b3252abe5642434a13d521169df3cb20061b65b47"
+        },
+        {
+          "archive_path": "data/source_outputs/shared_patch_cache/locked_outer_test_balanced/cache_manifest.json",
+          "destination": "data/source_outputs/shared_patch_cache/locked_outer_test_balanced/cache_manifest.json",
+          "bytes": 1600,
+          "sha256": "a730df0032a3cf0b821a6410e1482bae1d85e2ef0a250f28635e99bd90d8874e"
+        },
+        {
+          "archive_path": "data/source_outputs/shared_patch_cache/locked_outer_test_balanced/local_normalized.dat",
+          "destination": "data/source_outputs/shared_patch_cache/locked_outer_test_balanced/local_normalized.dat",
+          "bytes": 74979000,
+          "sha256": "8cae98c4ca2debe3b5d9c05d308e7addf5aa8e80c226a964444d4b49409bb834"
+        },
+        {
+          "archive_path": "data/source_outputs/shared_patch_cache/locked_outer_test_balanced/metadata.csv",
+          "destination": "data/source_outputs/shared_patch_cache/locked_outer_test_balanced/metadata.csv",
+          "bytes": 549852,
+          "sha256": "0fe3f8a616143b48119268c950bbaacc3baf4ea0e79ab2d51cc1223ce50f70e2"
+        },
+        {
+          "archive_path": "data/source_outputs/shared_patch_cache/outer_train_balanced/cache_manifest.json",
+          "destination": "data/source_outputs/shared_patch_cache/outer_train_balanced/cache_manifest.json",
+          "bytes": 1596,
+          "sha256": "9741749e3b5ee2f58b210f785b65097ee12ff1e928e9024ca31ba1ce1350465a"
+        },
+        {
+          "archive_path": "data/source_outputs/shared_patch_cache/outer_train_balanced/local_normalized.dat",
+          "destination": "data/source_outputs/shared_patch_cache/outer_train_balanced/local_normalized.dat",
+          "bytes": 174528000,
+          "sha256": "bd9a466c8069a270a5a97cea26a1225df4215d84421f735541d70be80abac69c"
+        },
+        {
+          "archive_path": "data/source_outputs/shared_patch_cache/outer_train_balanced/metadata.csv",
+          "destination": "data/source_outputs/shared_patch_cache/outer_train_balanced/metadata.csv",
+          "bytes": 1298261,
+          "sha256": "53f2cd346a289eb90e00e105c4d2a902cb9681a36cc372b262a84ae4ff6bf519"
+        },
+        {
+          "archive_path": "data/source_outputs/shared_patch_cache/stage3_stability_monitor_outer_train/cache_manifest.json",
+          "destination": "data/source_outputs/shared_patch_cache/stage3_stability_monitor_outer_train/cache_manifest.json",
+          "bytes": 1610,
+          "sha256": "a717cca28250243b9999e20eafdb10c11ef83aa9cd36d971563bd3aaa4a603e6"
+        },
+        {
+          "archive_path": "data/source_outputs/shared_patch_cache/stage3_stability_monitor_outer_train/local_normalized.dat",
+          "destination": "data/source_outputs/shared_patch_cache/stage3_stability_monitor_outer_train/local_normalized.dat",
+          "bytes": 471514500,
+          "sha256": "2a8687cfdc7bd8860b4747352233c355d040888ea10f15362f63cc9228708b8e"
+        },
+        {
+          "archive_path": "data/source_outputs/shared_patch_cache/stage3_stability_monitor_outer_train/metadata.csv",
+          "destination": "data/source_outputs/shared_patch_cache/stage3_stability_monitor_outer_train/metadata.csv",
+          "bytes": 3354056,
+          "sha256": "58b5240d7956ba2c026a554ccdd87e505056b6ffe16e3468ae6df40efc3d7def"
+        },
+        {
+          "archive_path": "data/source_outputs/stage0_protocol/frozen_transductive_indices/fixed_spatial_monitor_index_50000.csv",
+          "destination": "data/source_outputs/stage0_protocol/frozen_transductive_indices/fixed_spatial_monitor_index_50000.csv",
+          "bytes": 5001564,
+          "sha256": "cda29c3935f68a31a57b6a67213946126c8f13536694669639dd99636d9fc9b7"
+        },
+        {
+          "archive_path": "data/source_outputs/stage0_protocol/frozen_transductive_indices/ssl_transductive_unlabeled_index_50000.csv",
+          "destination": "data/source_outputs/stage0_protocol/frozen_transductive_indices/ssl_transductive_unlabeled_index_50000.csv",
+          "bytes": 4801548,
+          "sha256": "320bedc996cc5ac4026b551f7538df1ed4ca36c8647f5afb622efb82add5f8dc"
+        },
+        {
+          "archive_path": "data/source_outputs/stage0_protocol/normalization_stats_10m_14numerical_aspect_cyclic.json",
+          "destination": "data/source_outputs/stage0_protocol/normalization_stats_10m_14numerical_aspect_cyclic.json",
+          "bytes": 1578,
+          "sha256": "53b5e22358887538b9e78874a6bcfbdf24c3395a55dba69b78f9078b22a451de"
+        },
+        {
+          "archive_path": "data/source_outputs/stage1_spatial_partition/selected_outer_partition.json",
+          "destination": "data/source_outputs/stage1_spatial_partition/selected_outer_partition.json",
+          "bytes": 2009,
+          "sha256": "2062ae6b81b69b0481bf5163afd073b3a730f87bc5d79476629eca98816b01c7"
+        },
+        {
+          "archive_path": "data/source_outputs/stage1_split_first_pu/locked_outer_test_balanced_dataset.csv",
+          "destination": "data/source_outputs/stage1_split_first_pu/locked_outer_test_balanced_dataset.csv",
+          "bytes": 2047797,
+          "sha256": "3d4f50fcd784458c52a9f36742e04f48cadf9e77f71224383dc594c46db0f044"
+        },
+        {
+          "archive_path": "data/source_outputs/stage1_split_first_pu/outer_train_balanced_dataset.csv",
+          "destination": "data/source_outputs/stage1_split_first_pu/outer_train_balanced_dataset.csv",
+          "bytes": 4790371,
+          "sha256": "8cb9f872623ed11c2572958ee172f5a409f6061d43cfa5262f68ce4707a3dd64"
+        },
+        {
+          "archive_path": "data/source_outputs/stage3_spatial_model_development/preflight/inner_spatial_fold_assignment.csv",
+          "destination": "data/source_outputs/stage3_spatial_model_development/preflight/inner_spatial_fold_assignment.csv",
+          "bytes": 4816241,
+          "sha256": "2d9e88820dccf3ec7390c4674d9aa52d88c01bb99270b29f71c62b2328783dec"
+        },
+        {
+          "archive_path": "data/source_outputs/stage3_spatial_model_development/preflight/inner_spatial_fold_roles.csv",
+          "destination": "data/source_outputs/stage3_spatial_model_development/preflight/inner_spatial_fold_roles.csv",
+          "bytes": 3504530,
+          "sha256": "0e743c63b1d81a8ec2de5faead4cb55f69cf64a26e5d44644aa0724236bbfbfc"
+        },
+        {
+          "archive_path": "data/source_outputs/stage3_spatial_model_development/preflight/stage3_stability_monitor_outer_train_index.csv",
+          "destination": "data/source_outputs/stage3_spatial_model_development/preflight/stage3_stability_monitor_outer_train_index.csv",
+          "bytes": 8628171,
+          "sha256": "a2fb1d6f0745144568fa90cc981efda63c5a552235768a86809f07a3287dc9cf"
+        },
+        {
+          "archive_path": "evaluation/data/paper_class_decisions.csv",
+          "destination": "evaluation/data/paper_class_decisions.csv",
+          "bytes": 1050,
+          "sha256": "43c7fc5e95b70a87c59e9184ea7c5c862c73e134ded8f00f6f365d43fc70bcfe"
+        },
+        {
+          "archive_path": "evaluation/data/paper_paired_intervals.csv",
+          "destination": "evaluation/data/paper_paired_intervals.csv",
+          "bytes": 1331,
+          "sha256": "02ce3a61d731aa60b387a2bfd3d5205bc9823a2342b8fbedf161976c83ed36c0"
+        },
+        {
+          "archive_path": "evaluation/data/paper_regional_summary.csv",
+          "destination": "evaluation/data/paper_regional_summary.csv",
+          "bytes": 610,
+          "sha256": "6d298bbe88e678402fa98ad144d0d4a951ddb4d8e725d0fb0b0a244ec2fb64ff"
+        },
+        {
+          "archive_path": "evaluation/data/paper_test_metrics.csv",
+          "destination": "evaluation/data/paper_test_metrics.csv",
+          "bytes": 2648,
+          "sha256": "7a86c4778aa9aa0e3f90c8a066d86ab012f1e665ab4424c3be8398c572fea2aa"
+        },
+        {
+          "archive_path": "evaluation/data/raster_window_totals.csv",
+          "destination": "evaluation/data/raster_window_totals.csv",
+          "bytes": 35801,
+          "sha256": "17d9e45458525ef2cf9f316ae038699542f19725191d9006db8eef06406d7b5c"
+        },
+        {
+          "archive_path": "evaluation/data/test_sites.csv",
+          "destination": "evaluation/data/test_sites.csv",
+          "bytes": 863633,
+          "sha256": "fe1f6348ee92c52bbf82743989d172e2da9ad415179df0c3bbdae38ca1071e04"
+        }
+      ],
+      "delivery_status": "complete_verified"
+    },
+    {
+      "key": "reference",
+      "name": "GEO542-Kentucky-SSL-Reference-Map-Models_2026-11-30.zip",
+      "bytes": 1250024092,
+      "sha256": "606380807f873d2b788c09912812312b10d705f6515624c97b865d259eefc3db",
+      "parts": [
+        {
+          "name": "GEO542-Kentucky-SSL-Reference-Map-Models_2026-11-30.zip.part001",
+          "bytes": 100663296,
+          "sha256": "c8e0318c459e62b253d858901c3e3610344a703d201b370f1de70fb511b5a2a6"
+        },
+        {
+          "name": "GEO542-Kentucky-SSL-Reference-Map-Models_2026-11-30.zip.part002",
+          "bytes": 100663296,
+          "sha256": "0a616dfcd9c8e4ba1d141c7ca8164b8593a7e592312308577f4d60d355fa4576"
+        },
+        {
+          "name": "GEO542-Kentucky-SSL-Reference-Map-Models_2026-11-30.zip.part003",
+          "bytes": 100663296,
+          "sha256": "2bd689f0d99da068e6621642fd40141c9d5f274a8aeb311616e68361e996e617"
+        },
+        {
+          "name": "GEO542-Kentucky-SSL-Reference-Map-Models_2026-11-30.zip.part004",
+          "bytes": 100663296,
+          "sha256": "a0c2e5d1b32b87e34375245f084493778cd8003b1c13a73705f81ee39726ea3f"
+        },
+        {
+          "name": "GEO542-Kentucky-SSL-Reference-Map-Models_2026-11-30.zip.part005",
+          "bytes": 100663296,
+          "sha256": "50ebc3db14a43f1a6ec5fdbae4746257efb55db2d52a05ce7b4115604b54c1b2"
+        },
+        {
+          "name": "GEO542-Kentucky-SSL-Reference-Map-Models_2026-11-30.zip.part006",
+          "bytes": 100663296,
+          "sha256": "869c2bd9b232d90f84fb0d835242e0a1e655c3ff6fd074bd41026628e5896ed9"
+        },
+        {
+          "name": "GEO542-Kentucky-SSL-Reference-Map-Models_2026-11-30.zip.part007",
+          "bytes": 100663296,
+          "sha256": "8765b744c1ee93f94937ebc7d5318b9d14cc05eea4359d9c8b4633d7adf0e165"
+        },
+        {
+          "name": "GEO542-Kentucky-SSL-Reference-Map-Models_2026-11-30.zip.part008",
+          "bytes": 100663296,
+          "sha256": "7ca4c0c7f2e43e874c67683e0305845eba10838d8313ae17ba9a8e4fcc4185bd"
+        },
+        {
+          "name": "GEO542-Kentucky-SSL-Reference-Map-Models_2026-11-30.zip.part009",
+          "bytes": 100663296,
+          "sha256": "b4b2e20db5e5bdfe3de69d0a640cd54f7f68f83919b5a7286c6012e767a46b2e"
+        },
+        {
+          "name": "GEO542-Kentucky-SSL-Reference-Map-Models_2026-11-30.zip.part010",
+          "bytes": 100663296,
+          "sha256": "731d2f507c94e3f141764089f2435a0f75dc19548cb7374eee5889130e6fb973"
+        },
+        {
+          "name": "GEO542-Kentucky-SSL-Reference-Map-Models_2026-11-30.zip.part011",
+          "bytes": 100663296,
+          "sha256": "5975a553f8186773728ddf16ecc76976fc249bb3b789b607d69507c4bb2ad5b0"
+        },
+        {
+          "name": "GEO542-Kentucky-SSL-Reference-Map-Models_2026-11-30.zip.part012",
+          "bytes": 100663296,
+          "sha256": "ce24be4499381faf72fddc26d77494c20740ed132ccad277de94d427de390585"
+        },
+        {
+          "name": "GEO542-Kentucky-SSL-Reference-Map-Models_2026-11-30.zip.part013",
+          "bytes": 42064540,
+          "sha256": "a3e5888a9949b758649f891d0be56acb40bf36c5ad0a8f5a8b46cec19f0006bd"
+        }
+      ],
+      "folder_url": "https://drive.google.com/drive/folders/1-UAPaRbbj0VFvi-y4f9f-Kjx3baVPWRj",
+      "files": [
+        {
+          "archive_path": "data/reference_run/cnn/jobs/scratch__enc_3e-05__head_0.0001__seed_42__fold_0/best.pt",
+          "destination": "data/reference_run/cnn/jobs/scratch__enc_3e-05__head_0.0001__seed_42__fold_0/best.pt",
+          "bytes": 44774404,
+          "sha256": "8e655f015d64bb6d89c9ea3c4743f4b4332fbc597101c4f22424d907e9ecb091"
+        },
+        {
+          "archive_path": "data/reference_run/cnn/jobs/scratch__enc_3e-05__head_0.0001__seed_42__fold_1/best.pt",
+          "destination": "data/reference_run/cnn/jobs/scratch__enc_3e-05__head_0.0001__seed_42__fold_1/best.pt",
+          "bytes": 44774404,
+          "sha256": "47c2b574e33f39c8e69399617298f3f94ad2aed25e4413998addb453f7917de0"
+        },
+        {
+          "archive_path": "data/reference_run/cnn/jobs/scratch__enc_3e-05__head_0.0001__seed_42__fold_2/best.pt",
+          "destination": "data/reference_run/cnn/jobs/scratch__enc_3e-05__head_0.0001__seed_42__fold_2/best.pt",
+          "bytes": 44774404,
+          "sha256": "b6e500786fd41122e7cf87c15a839c03846bec40c7732065d56f103badb06ac8"
+        },
+        {
+          "archive_path": "data/reference_run/cnn/jobs/scratch__enc_3e-05__head_0.0001__seed_42__fold_3/best.pt",
+          "destination": "data/reference_run/cnn/jobs/scratch__enc_3e-05__head_0.0001__seed_42__fold_3/best.pt",
+          "bytes": 44774404,
+          "sha256": "084140736052c74b4e9585d039b229d4648952cbdd17548f5dc9e330ceb331d8"
+        },
+        {
+          "archive_path": "data/reference_run/cnn/jobs/scratch__enc_3e-05__head_0.0001__seed_42__fold_4/best.pt",
+          "destination": "data/reference_run/cnn/jobs/scratch__enc_3e-05__head_0.0001__seed_42__fold_4/best.pt",
+          "bytes": 44774404,
+          "sha256": "2f2db0cdefc21cf9b719271e4afbbdf6fc51b5ce4d842be7db5f1c237f4608d4"
+        },
+        {
+          "archive_path": "data/reference_run/cnn/jobs/scratch__enc_3e-05__head_0.0001__seed_43__fold_0/best.pt",
+          "destination": "data/reference_run/cnn/jobs/scratch__enc_3e-05__head_0.0001__seed_43__fold_0/best.pt",
+          "bytes": 44774404,
+          "sha256": "183c317173f68f41ef696dc30bc19c384cfd0cb295a6b17afd1c5ff26e856744"
+        },
+        {
+          "archive_path": "data/reference_run/cnn/jobs/scratch__enc_3e-05__head_0.0001__seed_43__fold_1/best.pt",
+          "destination": "data/reference_run/cnn/jobs/scratch__enc_3e-05__head_0.0001__seed_43__fold_1/best.pt",
+          "bytes": 44774404,
+          "sha256": "3520689c019f77dcd25836eaad04d8c04870ccbeb8fb73013d4db09f20ebf239"
+        },
+        {
+          "archive_path": "data/reference_run/cnn/jobs/scratch__enc_3e-05__head_0.0001__seed_43__fold_2/best.pt",
+          "destination": "data/reference_run/cnn/jobs/scratch__enc_3e-05__head_0.0001__seed_43__fold_2/best.pt",
+          "bytes": 44774404,
+          "sha256": "6608e5658c2707740e676f2737ace92e5830bda4f9c3b26bec1da4d3208ad030"
+        },
+        {
+          "archive_path": "data/reference_run/cnn/jobs/scratch__enc_3e-05__head_0.0001__seed_43__fold_3/best.pt",
+          "destination": "data/reference_run/cnn/jobs/scratch__enc_3e-05__head_0.0001__seed_43__fold_3/best.pt",
+          "bytes": 44774404,
+          "sha256": "2a384c7fae5eb67c323d23c05199027b60579fe8da78877d46d5ca1bce433236"
+        },
+        {
+          "archive_path": "data/reference_run/cnn/jobs/scratch__enc_3e-05__head_0.0001__seed_43__fold_4/best.pt",
+          "destination": "data/reference_run/cnn/jobs/scratch__enc_3e-05__head_0.0001__seed_43__fold_4/best.pt",
+          "bytes": 44774404,
+          "sha256": "643aff4c1f41a509ef56b1c52a5ef61a45c137bc11faafdba23abeaa7b58ae0b"
+        },
+        {
+          "archive_path": "data/reference_run/cnn/jobs/scratch__enc_3e-05__head_0.0001__seed_44__fold_0/best.pt",
+          "destination": "data/reference_run/cnn/jobs/scratch__enc_3e-05__head_0.0001__seed_44__fold_0/best.pt",
+          "bytes": 44774404,
+          "sha256": "cdacb4b40273feb5ad0fd51d35421aa343810f658cb4d1204494600321cff0e3"
+        },
+        {
+          "archive_path": "data/reference_run/cnn/jobs/scratch__enc_3e-05__head_0.0001__seed_44__fold_1/best.pt",
+          "destination": "data/reference_run/cnn/jobs/scratch__enc_3e-05__head_0.0001__seed_44__fold_1/best.pt",
+          "bytes": 44774404,
+          "sha256": "991cf213db046d634013e4e71a7cbd6d94ba4e22ef6a9e43561abf29595ccc13"
+        },
+        {
+          "archive_path": "data/reference_run/cnn/jobs/scratch__enc_3e-05__head_0.0001__seed_44__fold_2/best.pt",
+          "destination": "data/reference_run/cnn/jobs/scratch__enc_3e-05__head_0.0001__seed_44__fold_2/best.pt",
+          "bytes": 44774404,
+          "sha256": "523968a99a6bb2c1488d979bbb7c464c547b17a16fb497711d7405feadce58cc"
+        },
+        {
+          "archive_path": "data/reference_run/cnn/jobs/scratch__enc_3e-05__head_0.0001__seed_44__fold_3/best.pt",
+          "destination": "data/reference_run/cnn/jobs/scratch__enc_3e-05__head_0.0001__seed_44__fold_3/best.pt",
+          "bytes": 44774404,
+          "sha256": "9ab625d6c3615095a72ed7ab04113fa549dadb2dcdafb69e7dfd513f69fd87c6"
+        },
+        {
+          "archive_path": "data/reference_run/cnn/jobs/scratch__enc_3e-05__head_0.0001__seed_44__fold_4/best.pt",
+          "destination": "data/reference_run/cnn/jobs/scratch__enc_3e-05__head_0.0001__seed_44__fold_4/best.pt",
+          "bytes": 44774404,
+          "sha256": "18a4d154582b89b1fbc7e4bdddc130ffadf6ca71b64920806ccf7b76c8940f7a"
+        },
+        {
+          "archive_path": "data/reference_run/cnn/jobs/vicreg__enc_1e-05__head_0.001__seed_42__fold_0/best.pt",
+          "destination": "data/reference_run/cnn/jobs/vicreg__enc_1e-05__head_0.001__seed_42__fold_0/best.pt",
+          "bytes": 44774532,
+          "sha256": "e929d88e155052ad3ecc1909712e5127ed9b328cc43bb587fc9aecf2524d044b"
+        },
+        {
+          "archive_path": "data/reference_run/cnn/jobs/vicreg__enc_1e-05__head_0.001__seed_42__fold_1/best.pt",
+          "destination": "data/reference_run/cnn/jobs/vicreg__enc_1e-05__head_0.001__seed_42__fold_1/best.pt",
+          "bytes": 44774532,
+          "sha256": "cae89f55b7654c8e4f09ba85a5726a2e86fdf78b5e570fb3dfb7a723253133f8"
+        },
+        {
+          "archive_path": "data/reference_run/cnn/jobs/vicreg__enc_1e-05__head_0.001__seed_42__fold_2/best.pt",
+          "destination": "data/reference_run/cnn/jobs/vicreg__enc_1e-05__head_0.001__seed_42__fold_2/best.pt",
+          "bytes": 44774532,
+          "sha256": "bba79baaba8f33995e452aad202459bdb53831b3d7f784fac0962f5e9bf5b5f2"
+        },
+        {
+          "archive_path": "data/reference_run/cnn/jobs/vicreg__enc_1e-05__head_0.001__seed_42__fold_3/best.pt",
+          "destination": "data/reference_run/cnn/jobs/vicreg__enc_1e-05__head_0.001__seed_42__fold_3/best.pt",
+          "bytes": 44774532,
+          "sha256": "5fdf807b444ecf931f65a7eabc945347f5f6037e6e97cf8a4f2e26a52f538590"
+        },
+        {
+          "archive_path": "data/reference_run/cnn/jobs/vicreg__enc_1e-05__head_0.001__seed_42__fold_4/best.pt",
+          "destination": "data/reference_run/cnn/jobs/vicreg__enc_1e-05__head_0.001__seed_42__fold_4/best.pt",
+          "bytes": 44774532,
+          "sha256": "43d022181fb76d0ae0457b15479f0776c149ee8ae6f510b20435751be08ccda2"
+        },
+        {
+          "archive_path": "data/reference_run/cnn/jobs/vicreg__enc_1e-05__head_0.001__seed_43__fold_0/best.pt",
+          "destination": "data/reference_run/cnn/jobs/vicreg__enc_1e-05__head_0.001__seed_43__fold_0/best.pt",
+          "bytes": 44774532,
+          "sha256": "d200d74622f03207580bf2d4d7eda0107d90a374a39d4b46b821c7fe0c2eb067"
+        },
+        {
+          "archive_path": "data/reference_run/cnn/jobs/vicreg__enc_1e-05__head_0.001__seed_43__fold_1/best.pt",
+          "destination": "data/reference_run/cnn/jobs/vicreg__enc_1e-05__head_0.001__seed_43__fold_1/best.pt",
+          "bytes": 44774532,
+          "sha256": "2bca657c3799ddfff8a4a6106f2a1d964e805d82a895ff1afb6d237566f27347"
+        },
+        {
+          "archive_path": "data/reference_run/cnn/jobs/vicreg__enc_1e-05__head_0.001__seed_43__fold_2/best.pt",
+          "destination": "data/reference_run/cnn/jobs/vicreg__enc_1e-05__head_0.001__seed_43__fold_2/best.pt",
+          "bytes": 44774532,
+          "sha256": "f2ce0083cd9a1d1e59a0c91a920d2b52250679a8ad157368116761222b82d54c"
+        },
+        {
+          "archive_path": "data/reference_run/cnn/jobs/vicreg__enc_1e-05__head_0.001__seed_43__fold_3/best.pt",
+          "destination": "data/reference_run/cnn/jobs/vicreg__enc_1e-05__head_0.001__seed_43__fold_3/best.pt",
+          "bytes": 44774532,
+          "sha256": "94960d39c0fcbc998b924ff9646303f4727aa4e0af906725dd8f601a41ed4a2c"
+        },
+        {
+          "archive_path": "data/reference_run/cnn/jobs/vicreg__enc_1e-05__head_0.001__seed_43__fold_4/best.pt",
+          "destination": "data/reference_run/cnn/jobs/vicreg__enc_1e-05__head_0.001__seed_43__fold_4/best.pt",
+          "bytes": 44774532,
+          "sha256": "17f94abd00b22beb1a84c6d3fa4d030bf47d57c8ec8e7965a7e4d81bcc8faa72"
+        },
+        {
+          "archive_path": "data/reference_run/cnn/jobs/vicreg__enc_1e-05__head_0.001__seed_44__fold_0/best.pt",
+          "destination": "data/reference_run/cnn/jobs/vicreg__enc_1e-05__head_0.001__seed_44__fold_0/best.pt",
+          "bytes": 44774532,
+          "sha256": "24a0344c65cf4980db92f35c545cc10a6a5783d0dced876d762cb15f002d720f"
+        },
+        {
+          "archive_path": "data/reference_run/cnn/jobs/vicreg__enc_1e-05__head_0.001__seed_44__fold_1/best.pt",
+          "destination": "data/reference_run/cnn/jobs/vicreg__enc_1e-05__head_0.001__seed_44__fold_1/best.pt",
+          "bytes": 44774532,
+          "sha256": "8e8a29fa6bc8072d50b73e6aa0f2e64e406d73f5d652c7c317107d3a3eec3991"
+        },
+        {
+          "archive_path": "data/reference_run/cnn/jobs/vicreg__enc_1e-05__head_0.001__seed_44__fold_2/best.pt",
+          "destination": "data/reference_run/cnn/jobs/vicreg__enc_1e-05__head_0.001__seed_44__fold_2/best.pt",
+          "bytes": 44774532,
+          "sha256": "5994c1530617eb78d0c83050d710364e63c8ff70a50ffe086ccd524c42c53be9"
+        },
+        {
+          "archive_path": "data/reference_run/cnn/jobs/vicreg__enc_1e-05__head_0.001__seed_44__fold_3/best.pt",
+          "destination": "data/reference_run/cnn/jobs/vicreg__enc_1e-05__head_0.001__seed_44__fold_3/best.pt",
+          "bytes": 44774532,
+          "sha256": "14cf882f41b4e56d53f0e7afe32a67f3375de05b6b5aef73497fb185b89eb066"
+        },
+        {
+          "archive_path": "data/reference_run/cnn/jobs/vicreg__enc_1e-05__head_0.001__seed_44__fold_4/best.pt",
+          "destination": "data/reference_run/cnn/jobs/vicreg__enc_1e-05__head_0.001__seed_44__fold_4/best.pt",
+          "bytes": 44774532,
+          "sha256": "dfe68025275d8155120ab9cd9e0d87d80ef5cf193c937eeae95618a2489817b5"
+        },
+        {
+          "archive_path": "data/reference_run/logistic/fold_0.joblib",
+          "destination": "data/reference_run/logistic/fold_0.joblib",
+          "bytes": 1774,
+          "sha256": "c37f088a7859ff7a5a812f7d2ca8de209b79c0d02ae382eefe662017df36296c"
+        },
+        {
+          "archive_path": "data/reference_run/logistic/fold_1.joblib",
+          "destination": "data/reference_run/logistic/fold_1.joblib",
+          "bytes": 1774,
+          "sha256": "761f05e810bb16fa0b9aae97866d14fa73e66bbbc88d9102d058e4b1d25f1757"
+        },
+        {
+          "archive_path": "data/reference_run/logistic/fold_2.joblib",
+          "destination": "data/reference_run/logistic/fold_2.joblib",
+          "bytes": 1774,
+          "sha256": "a22e568d50225816c15da95ef0a65e76b3ca36a6003ed9b6e0244815db9915c7"
+        },
+        {
+          "archive_path": "data/reference_run/logistic/fold_3.joblib",
+          "destination": "data/reference_run/logistic/fold_3.joblib",
+          "bytes": 1774,
+          "sha256": "0a4136bd139091c79b26ad509d6e6f413a95937568997280b4a824d7576b2676"
+        },
+        {
+          "archive_path": "data/reference_run/logistic/fold_4.joblib",
+          "destination": "data/reference_run/logistic/fold_4.joblib",
+          "bytes": 1774,
+          "sha256": "7e5b7db799f31a718720693a6cda9dfcc669d85225e2f8a8dba951777c1c5bbc"
+        },
+        {
+          "archive_path": "data/reference_run/selection/cnn_family_winners.csv",
+          "destination": "data/reference_run/selection/cnn_family_winners.csv",
+          "bytes": 798,
+          "sha256": "ac98bd100b2d95f8bd5b64ac71acf228900efaf4ed01de0d8297b62d2296eceb"
+        },
+        {
+          "archive_path": "data/reference_run/selection/selection_lock.json",
+          "destination": "data/reference_run/selection/selection_lock.json",
+          "bytes": 356,
+          "sha256": "3f187b2659703ab40671fa17e29e5c7d56f04c9fbee7c1c64800dd2acc2ff517"
+        },
+        {
+          "archive_path": "data/reference_run/selection/cnn_settings.csv",
+          "destination": "data/reference_run/selection/cnn_settings.csv",
+          "bytes": 17102,
+          "sha256": "232014e375d50353f8ac2a2d2af4d68f82864f567cb2a7ca90a84bf4ae60cc29"
+        },
+        {
+          "archive_path": "data/reference_run/logistic/selection.json",
+          "destination": "data/reference_run/logistic/selection.json",
+          "bytes": 558,
+          "sha256": "3d6b9153c0f2b534ff90fe83da9bd7300790bd729e6fdf9855c6223744851509"
+        },
+        {
+          "archive_path": "data/reference_run/final_evaluation/test_predictions.csv",
+          "destination": "data/reference_run/final_evaluation/test_predictions.csv",
+          "bytes": 1385832,
+          "sha256": "78216ec827b9422ec1426eb0268ebdd1bff932bcd9284b28674ea8c2b40e6888"
+        },
+        {
+          "archive_path": "data/reference_run/final_evaluation/model_performance.csv",
+          "destination": "data/reference_run/final_evaluation/model_performance.csv",
+          "bytes": 1142,
+          "sha256": "16df210b8b1bd24244284226b230a9331daf33e1b74b1ad22bdd248fd6430e89"
+        },
+        {
+          "archive_path": "data/reference_run/inputs/normalization_stats_10m_14numerical_aspect_cyclic.json",
+          "destination": "data/reference_run/inputs/normalization_stats_10m_14numerical_aspect_cyclic.json",
+          "bytes": 1578,
+          "sha256": "53b5e22358887538b9e78874a6bcfbdf24c3395a55dba69b78f9078b22a451de"
+        },
+        {
+          "archive_path": "data/reference_run/cnn_manifest.csv",
+          "destination": "data/reference_run/cnn_manifest.csv",
+          "bytes": 408457,
+          "sha256": "a3530b3ed9629ec7c167794131d589cf6d7c1f9017a6a97cc181e2b8a16c87df"
+        },
+        {
+          "archive_path": "data/reference_run/experiment_config.json",
+          "destination": "data/reference_run/experiment_config.json",
+          "bytes": 2223,
+          "sha256": "6449b4d0e5280b0b8418815b347c25ede0a7fd3b5e8c228724091388171cb1c6"
+        },
+        {
+          "archive_path": "data/reference_run/provenance/geo542_single_view_random_20261025.json",
+          "destination": "data/reference_run/provenance/geo542_single_view_random_20261025.json",
+          "bytes": 1694,
+          "sha256": "5e5d4c0f560cd670e3a76a524fbc9699d23c08f0d345b053bd9bfe41307826b7"
+        },
+        {
+          "archive_path": "data/reference_run/provenance/original_map_inference_contract.json",
+          "destination": "data/reference_run/provenance/original_map_inference_contract.json",
+          "bytes": 13559,
+          "sha256": "1ff7f09d83f9bbd31267207b6bc518ac9289ca6badc28caa9352d3d2d0b7c319"
+        },
+        {
+          "archive_path": "data/reference_run/provenance/original_map_input_reproduction_QA.json",
+          "destination": "data/reference_run/provenance/original_map_input_reproduction_QA.json",
+          "bytes": 456,
+          "sha256": "12c17f1c3e915cc274ba46f0493b899c0339267f9f616b326378fce84aedeea7"
+        },
+        {
+          "archive_path": "data/reference_run/provenance/original_map_completion.json",
+          "destination": "data/reference_run/provenance/original_map_completion.json",
+          "bytes": 4209,
+          "sha256": "8d5a5fe9eb5233ec4fd967aa2c0890ca6b34d962c0e7b9fa137d0a6ad6b0bb65"
+        }
+      ],
+      "delivery_status": "awaiting_explicit_upload_approval"
+    }
+  ]
+}

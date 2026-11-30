@@ -1,0 +1,20 @@
+{
+  "checked_at_utc": "2026-11-30T21:06:46.274301+00:00",
+  "check": "Actual 96 MiB download parts assembled and verified with the distributed installer",
+  "archives": [
+    {
+      "archive": "GEO542-Kentucky-SSL-Training-Inputs_2026-11-30.zip",
+      "parts": 22,
+      "bytes": 2121979945,
+      "sha256": "d9beb426af6d7dc8ed6a9311af696b1e3acbd468589d29f1bb42350fa17003b8",
+      "passed": true
+    },
+    {
+      "archive": "GEO542-Kentucky-SSL-Reference-Map-Models_2026-11-30.zip",
+      "parts": 13,
+      "bytes": 1250024092,
+      "sha256": "606380807f873d2b788c09912812312b10d705f6515624c97b865d259eefc3db",
+      "passed": true
+    }
+  ]
+}

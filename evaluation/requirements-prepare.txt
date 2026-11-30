@@ -1,0 +1,4 @@
+# Optional input-preparation environment observed locally: Python 3.10.19
+# Keep separate from the pinned Python 3.12 evaluation environment.
+numpy==1.26.4
+rasterio==1.4.3

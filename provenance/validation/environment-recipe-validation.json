@@ -1,0 +1,78 @@
+{
+  "passed": true,
+  "requirements_match_observed_environment": [
+    {
+      "package": "numpy",
+      "pin": "1.24.3",
+      "observed": "1.24.3"
+    },
+    {
+      "package": "pandas",
+      "pin": "2.3.3",
+      "observed": "2.3.3"
+    },
+    {
+      "package": "scipy",
+      "pin": "1.10.1",
+      "observed": "1.10.1"
+    },
+    {
+      "package": "scikit-learn",
+      "pin": "1.5.1",
+      "observed": "1.5.1"
+    },
+    {
+      "package": "torch",
+      "pin": "2.3.1",
+      "observed": "2.3.1"
+    },
+    {
+      "package": "joblib",
+      "pin": "1.5.2",
+      "observed": "1.5.2"
+    },
+    {
+      "package": "psutil",
+      "pin": "7.0.0",
+      "observed": "7.0.0"
+    },
+    {
+      "package": "rasterio",
+      "pin": "1.4.3",
+      "observed": "1.4.3"
+    },
+    {
+      "package": "PyYAML",
+      "pin": "6.0.2",
+      "observed": "6.0.2"
+    },
+    {
+      "package": "pyproj",
+      "pin": "3.6.1",
+      "observed": "3.6.1"
+    },
+    {
+      "package": "matplotlib",
+      "pin": "3.9.2",
+      "observed": "3.9.2"
+    },
+    {
+      "package": "Pillow",
+      "pin": "11.1.0",
+      "observed": "11.1.0"
+    },
+    {
+      "package": "affine",
+      "pin": "2.4.0",
+      "observed": "2.4.0"
+    },
+    {
+      "package": "packaging",
+      "pin": "25.0",
+      "observed": "25.0"
+    }
+  ],
+  "conda_recipe_yaml_parsed": true,
+  "clean_install_tested": false,
+  "historical_lock": false
+}

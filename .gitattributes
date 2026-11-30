@@ -1,0 +1,2 @@
+# Preserve snapshot bytes and config/checkpoint provenance hashes across platforms.
+* -text

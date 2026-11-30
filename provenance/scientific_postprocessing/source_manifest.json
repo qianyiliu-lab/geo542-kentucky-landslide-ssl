@@ -1,0 +1,50 @@
+{
+  "scope": "Historical scientific postprocessing provenance; these sources are not automatically portable entrypoints.",
+  "files": [
+    {
+      "repository_path": "provenance/scientific_postprocessing/build_geo542_final_figures.py",
+      "original_project_relative_path": "scripts/build_geo542_final_figures.py",
+      "bytes": 22549,
+      "sha256": "8e54cb56871c11a3c8cc7e346153c51aee80ce151c21cab83586c0cae261dd1f",
+      "copied_unchanged": true,
+      "purpose": "Original fixed-result exporter: selection/test/source tables and early Figures1-5 plus conditioning-factor figure copy; prior numbering."
+    },
+    {
+      "repository_path": "provenance/scientific_postprocessing/build_geo542_regional_figures.py",
+      "original_project_relative_path": "scripts/build_geo542_regional_figures.py",
+      "bytes": 12687,
+      "sha256": "5ca800903cdd578d3f650e0eea4f9ccde894fb1b84c81815def936058806421f",
+      "copied_unchanged": true,
+      "purpose": "Regional mean/SD/difference maps and histograms, Figure6/7, native-grid statistics references and paper renumbering."
+    },
+    {
+      "repository_path": "provenance/scientific_postprocessing/revise_geo542_figures_20261027.py",
+      "original_project_relative_path": "scripts/revise_geo542_figures_20261027.py",
+      "bytes": 12962,
+      "sha256": "43684aada5492fea3819d8b022547754cc654af0101c68baf16bf67f56a0501f",
+      "copied_unchanged": true,
+      "purpose": "Focused inventory/framework figure revision using fixed stage1 and experiment inputs."
+    },
+    {
+      "repository_path": "provenance/scientific_postprocessing/geo542_logic_figures_20261117.py",
+      "original_project_relative_path": "scripts/geo542_logic_figures_20261117.py",
+      "bytes": 15544,
+      "sha256": "43799fe41e65b7e3d35fff49af2a4ef0baf9765abb89f3275334d849762c0e4b",
+      "copied_unchanged": true,
+      "purpose": "November17 redraw of final-numbered Figures3,4,5,8 from saved final source_data tables and existingfigure names."
+    },
+    {
+      "repository_path": "provenance/scientific_postprocessing/geo542_journal_effects.py",
+      "original_project_relative_path": "scripts/geo542_journal_effects.py",
+      "bytes": 8910,
+      "sha256": "f83ae7406890d196ba19f4375c703dec8a91f79f722d5e74ff21740e7ce7efe8",
+      "copied_unchanged": true,
+      "purpose": "Paired class-decision analysis and final comparison/regional-susceptibility figures from finalsource_data+maps."
+    }
+  ],
+  "validation": {
+    "python_ast_passed": 5,
+    "recognized_credential_patterns_found": false,
+    "executed": false
+  }
+}
